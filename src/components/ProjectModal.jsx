@@ -184,7 +184,7 @@ export default function ProjectModal({ project, onClose }) {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                 {project.deliverables.map((item, idx) => (
                   <div key={idx} className="flex items-start gap-2.5 p-3 rounded-sm border border-border-subtle text-xs sm:text-sm text-ink-secondary">
-                    <span className="text-accent-strong mt-0.5">—</span>
+                    <span className="text-accent-strong mt-0.5">•</span>
                     <span>{t(`data.portfolio.${project.id}.deliverables.${idx}`, item)}</span>
                   </div>
                 ))}

@@ -12,8 +12,8 @@ export default function TunisiaLab() {
   const getEntityIcon = (idx) => {
     switch (idx) {
       case 0: return <Cpu className="w-5 h-5 text-accent-strong" />;
-      case 1: return <Film className="w-5 h-5 text-cyan-400" />;
-      case 2: return <GraduationCap className="w-5 h-5 text-amber-400" />;
+      case 1: return <Film className="w-5 h-5 text-accent-strong" />;
+      case 2: return <GraduationCap className="w-5 h-5 text-accent-strong" />;
       case 3: default: return <Box className="w-5 h-5 text-accent-strong" />;
     }
   };
@@ -33,7 +33,7 @@ export default function TunisiaLab() {
       <div className="absolute inset-0 bg-gradient-to-b from-void via-transparent to-void" />
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
-        
+
         {/* Header */}
         <div ref={headerRef} className={`reveal-blur ${headerVisible ? 'is-visible' : ''} max-w-3xl space-y-3`}>
           <span className="eyebrow block">
@@ -62,8 +62,8 @@ export default function TunisiaLab() {
                 className="card-surface p-6 flex flex-col justify-between space-y-6 border border-border-default hover:border-accent/40 transition-all group"
               >
                 <div className="space-y-4">
-                  <div className="flex items-center justify-between">
-                    <div className="w-10 h-10 rounded-sm bg-surface-elevated border border-border-subtle flex items-center justify-center group-hover:scale-105 transition-transform">
+                  <div className="flex items-center justify-between gap-2">
+                    <div className="w-10 h-10 rounded-sm bg-surface-elevated border border-border-subtle flex items-center justify-center group-hover:scale-105 transition-transform shrink-0">
                       {getEntityIcon(idx)}
                     </div>
                     <span className="badge-mono text-[10px]">
@@ -75,7 +75,7 @@ export default function TunisiaLab() {
                     <h3 className="font-display font-medium text-xl text-ink-primary">
                       {entName}
                     </h3>
-                    <div className="font-mono text-xs text-accent-strong font-semibold mt-0.5">
+                    <div className="font-mono text-xs text-accent-strong font-semibold mt-1 leading-snug">
                       {entCert}
                     </div>
                   </div>
@@ -85,30 +85,30 @@ export default function TunisiaLab() {
                   </p>
                 </div>
 
-                <div className="pt-4 border-t border-border-subtle flex items-center gap-1.5 text-[11px] font-mono text-ink-tertiary">
-                  <MapPin className="w-3.5 h-3.5 text-accent-strong flex-shrink-0" />
-                  <span className="truncate">{entLoc}</span>
+                <div className="pt-4 border-t border-border-subtle flex items-start gap-1.5 text-[11px] font-mono text-ink-tertiary">
+                  <MapPin className="w-3.5 h-3.5 text-accent-strong flex-shrink-0 mt-0.5" />
+                  <span className="leading-snug">{entLoc}</span>
                 </div>
               </div>
             );
           })}
         </div>
 
-        {/* Value Arbitrage Banner */}
+        {/* Creative & R&D Lab Banner */}
         <div className="p-8 rounded-sm bg-surface-elevated border border-border-subtle flex flex-col md:flex-row items-center justify-between gap-6">
-          <div className="space-y-1 text-left">
+          <div className="space-y-1 text-left rtl:text-right">
             <div className="font-display font-medium text-lg text-ink-primary">
               {t('tunisiaLab.whyTitle')}
             </div>
-            <p className="text-xs text-ink-secondary max-w-2xl">
-              {t('tunisiaLab.desc')}
+            <p className="text-xs text-ink-secondary max-w-2xl leading-relaxed">
+              {t('tunisiaLab.whyDesc')}
             </p>
           </div>
           <a
             href="#contact"
             className="btn-primary whitespace-nowrap text-xs font-mono uppercase tracking-widest !py-3 !px-6"
           >
-            {t('hero.ctaPrimary')}
+            {t('tunisiaLab.cta')}
           </a>
         </div>
 

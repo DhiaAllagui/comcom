@@ -11,12 +11,16 @@ import ContactSection from './components/ContactSection';
 import Footer from './components/Footer';
 import ScrollToTop from './components/ScrollToTop';
 import HourglassSpinner from './components/HourglassSpinner';
+import InvestorDataRoom from './components/InvestorDataRoom';
 import { agencyInfo } from './data/agencyData';
 import { MessageCircle } from 'lucide-react';
 
 export default function App() {
   const [loading, setLoading] = useState(true);
   const [removed, setRemoved] = useState(false);
+  const [dataRoomOpen, setDataRoomOpen] = useState(false);
+  const [selectedDepartment, setSelectedDepartment] = useState('');
+  const [prefilledBrief, setPrefilledBrief] = useState('');
 
   useEffect(() => {
     const timer = setTimeout(() => {
@@ -32,6 +36,11 @@ export default function App() {
       clearTimeout(removeTimer);
     };
   }, []);
+
+  const handleRequestDocument = (docTitle, reference) => {
+    setSelectedDepartment('Group Headquarters');
+    setPrefilledBrief(`Investor Data Room Request: Please send the official verified PDF copy of ${docTitle} (${reference}).`);
+  };
 
   return (
     <div className="min-h-screen bg-void text-ink-primary selection:bg-accent selection:text-white relative">
@@ -50,46 +59,59 @@ export default function App() {
                 COMCOM GROUP
               </div>
               <div className="font-mono text-[10px] uppercase tracking-widest text-accent-strong font-semibold">
-                Delaware Holding · Global Media Conglomerate
+                Delaware Holding · Creative & Impact Powerhouse
               </div>
             </div>
           </div>
         </div>
       )}
 
-      {/* Header Navigation */}
-      <Navbar />
+      {/* Header Navigation (5-Pillar + Trilingual EN/FR/AR) */}
+      <Navbar onOpenDataRoom={() => setDataRoomOpen(true)} />
 
       {/* Main Agency & Conglomerate Architecture */}
       <main>
-        {/* 1. WHAT WE ARE — hero: plain-language explanation of the company */}
-        <Hero />
+        {/* 1. HERO: Creative & Impact Powerhouse + Animated Impact Counters */}
+        <Hero onOpenDataRoom={() => setDataRoomOpen(true)} />
 
-        {/* 2. WHAT WE DO — the three engines, explained before the term is used */}
+        {/* 2. AUDIENCE ROUTING: 3 Clear Pathways */}
+        <AudienceRouter
+          onSelectInquiry={(dept) => setSelectedDepartment(dept)}
+          onOpenDataRoom={() => setDataRoomOpen(true)}
+        />
+
+        {/* 3. STUDIOS & PRODUCTION: Tri-Engine Model + 8 Core Divisions */}
         <Services />
 
-        {/* 3. WHO WE SERVE — three intent pathways */}
-        <AudienceRouter />
-
-        {/* 4. PROOF — track record: AAIC Riyadh, Street Food Fest Tunis, Rap Tour */}
+        {/* 4. LIVE EXPERIENCES & EXPOS: Flagship 2026-2027 Projects & Legacy Portfolio */}
         <Portfolio />
 
-        {/* 5. GLOBAL PRESENCE — corporate governance & Delaware holding */}
-        <About />
+        {/* 5. THE GROUP: Global Architecture & Verified Legal Entities */}
+        <About onOpenDataRoom={() => setDataRoomOpen(true)} />
 
-        {/* 6. FLAGSHIP — proprietary labels, digital magazines & the "Drawers — أدراج" podcast */}
+        {/* 6. MEDIA, INFLUENCE & VENTURES: 5 Labels, 4 Digital Magazines & 4 Original Podcasts */}
         <Ventures />
 
-        {/* 7. "The Lab" — regional production hub (Winkom, COM COM, Pro Skills, Magic Box) */}
+        {/* 7. TUNISIA: The Creative, Technical & R&D Lab */}
         <TunisiaLab />
 
-        {/* 8. CONTACT */}
-        <ContactSection />
-
+        {/* 8. CONTACT & INVESTOR PORTAL */}
+        <ContactSection
+          selectedDepartment={selectedDepartment}
+          prefilledBrief={prefilledBrief}
+          onOpenDataRoom={() => setDataRoomOpen(true)}
+        />
       </main>
 
-      {/* 9. Global Footprint 4-Hub Pillars & Unified Footer */}
-      <Footer />
+      {/* 9. Global Footprint 5-Hub Pillars & Unified Footer */}
+      <Footer onOpenDataRoom={() => setDataRoomOpen(true)} />
+
+      {/* Gated Investor & Institutional Data Room Modal */}
+      <InvestorDataRoom
+        isOpen={dataRoomOpen}
+        onClose={() => setDataRoomOpen(false)}
+        onRequestDocument={handleRequestDocument}
+      />
 
       {/* Scroll to Top */}
       <ScrollToTop />

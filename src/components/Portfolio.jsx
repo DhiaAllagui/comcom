@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { majorAchievements } from '../data/agencyData';
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight, Calendar } from 'lucide-react';
 import ProjectModal from './ProjectModal';
 import { useReveal } from '../hooks/useReveal';
 
@@ -15,6 +15,7 @@ function ProjectCard({ project, idx, onSelect }) {
   const projectDivision = t(`data.portfolio.${project.id}.division`, project.division);
   const projectLocation = t(`data.portfolio.${project.id}.location`, project.location);
   const projectSummary = t(`data.portfolio.${project.id}.summary`, project.summary);
+  const projectYear = t(`data.portfolio.${project.id}.year`, project.year || '2026–2027');
 
   return (
     <div
@@ -36,14 +37,15 @@ function ProjectCard({ project, idx, onSelect }) {
           loading="lazy"
           className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
         />
-        <div className="absolute inset-0" style={{ background: 'linear-gradient(180deg, transparent 40%, rgba(6,7,10,0.85) 100%)' }} />
+        <div className="absolute inset-0" style={{ background: 'linear-gradient(180deg, transparent 35%, rgba(6,7,10,0.88) 100%)' }} />
 
-        <div className="absolute top-4 left-4 right-4 flex items-center justify-between z-10">
+        <div className="absolute top-4 left-4 right-4 flex flex-wrap items-center justify-between gap-2 z-10">
           <span className="badge-mono">
             {projectDivision}
           </span>
-          <span className="font-mono text-[10px] px-2 py-0.5 rounded-sm bg-void/90 text-ink-secondary border border-border-subtle">
-            {projectLocation}
+          <span className="inline-flex items-center gap-1 font-mono text-[10px] px-2 py-0.5 rounded-sm bg-void/90 text-ink-primary border border-border-subtle">
+            <Calendar className="w-3 h-3 text-accent-strong" />
+            <span>{projectYear}</span>
           </span>
         </div>
 
@@ -77,6 +79,10 @@ function ProjectCard({ project, idx, onSelect }) {
       {/* Text */}
       <div className="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-4">
         <div>
+          <div className="font-mono text-[11px] text-ink-tertiary mb-1.5">
+            {projectLocation}
+          </div>
+
           <h3 className="font-display font-medium text-xl text-ink-primary mb-2 group-hover:text-accent-strong transition-colors">
             {projectTitle}
           </h3>
@@ -88,7 +94,7 @@ function ProjectCard({ project, idx, onSelect }) {
           <div className="space-y-1.5 pt-2 border-t border-border-subtle">
             {project.highlights.slice(0, 2).map((item, i) => (
               <div key={i} className="flex items-start gap-2 text-xs text-ink-secondary">
-                <span className="text-accent-strong mt-0.5">—</span>
+                <span className="text-accent-strong mt-0.5">•</span>
                 <span className="line-clamp-1">{t(`data.portfolio.${project.id}.highlights.${i}`, item)}</span>
               </div>
             ))}
@@ -102,7 +108,7 @@ function ProjectCard({ project, idx, onSelect }) {
               target="_blank"
               rel="noopener noreferrer"
               onClick={(e) => e.stopPropagation()}
-              className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-sm bg-accent/15 border border-accent/30 text-accent-strong hover:bg-accent hover:text-white text-[11px] font-mono transition-all"
+              className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-sm bg-accent/15 border border-accent/30 text-accent-strong hover:bg-accent hover:text-void text-[11px] font-mono transition-all"
             >
               <span>globalvillagetunisia.com</span>
               <ArrowUpRight className="w-3 h-3 rtl-flip" />
@@ -128,40 +134,39 @@ function ProjectCard({ project, idx, onSelect }) {
 
 export default function Portfolio() {
   const { t } = useTranslation();
-  const [activeCategory, setActiveCategory] = useState('All');
+  const [activeCategory, setActiveCategory] = useState('all');
   const [selectedProject, setSelectedProject] = useState(null);
   const [headerRef, headerVisible] = useReveal();
 
   const categories = [
-    { key: 'All', label: t('portfolio.filters.all') },
-    { key: 'Events & Expo', label: t('portfolio.filters.events') },
-    { key: 'Studios', label: t('portfolio.filters.studios') },
-    { key: 'Advertising', label: t('portfolio.filters.advertising') },
+    { key: 'all', label: t('portfolio.filters.all') },
+    { key: 'events', label: t('portfolio.filters.events') },
+    { key: 'studios', label: t('portfolio.filters.studios') },
+    { key: 'advertising', label: t('portfolio.filters.advertising') },
   ];
 
-  const filteredProjects = activeCategory === 'All'
+  const filteredProjects = activeCategory === 'all'
     ? majorAchievements
-    : majorAchievements.filter((p) => {
-        if (activeCategory === 'Events & Expo') return p.division.includes('Events');
-        if (activeCategory === 'Studios') return p.division.includes('Studios');
-        if (activeCategory === 'Advertising') return p.division.includes('Advertising');
-        return true;
-      });
+    : majorAchievements.filter((p) => p.categoryKey === activeCategory);
 
   return (
-    <section id="portfolio" className="relative py-28 bg-surface-base border-t border-border-subtle">
+    <section id="live-experiences" className="relative py-28 bg-surface-base border-t border-border-subtle">
+      <div id="portfolio" className="absolute -top-20" />
       <div id="flagship" className="absolute -top-20" />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Header */}
         <div ref={headerRef} className={`reveal-blur ${headerVisible ? 'is-visible' : ''} flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16`}>
-          <div className="max-w-2xl">
-            <span className="eyebrow block mb-3">
+          <div className="max-w-2xl space-y-3">
+            <span className="eyebrow block">
               {t('portfolio.eyebrow')}
             </span>
             <h2 className="font-display font-medium text-3xl sm:text-5xl lg:text-6xl text-ink-primary tracking-tight">
               {t('portfolio.title')}
             </h2>
+            <p className="text-ink-secondary text-sm sm:text-base leading-relaxed">
+              {t('portfolio.desc')}
+            </p>
           </div>
 
           {/* Filter Pills */}
@@ -169,6 +174,7 @@ export default function Portfolio() {
             {categories.map((cat) => (
               <button
                 key={cat.key}
+                type="button"
                 onClick={() => setActiveCategory(cat.key)}
                 className={`px-4 py-2 rounded-sm text-xs font-semibold tracking-wider uppercase transition-all ${
                   activeCategory === cat.key
@@ -183,7 +189,7 @@ export default function Portfolio() {
           </div>
         </div>
 
-        {/* Bento Grid — inside floating panel */}
+        {/* Bento Grid inside floating panel */}
         <div className="panel-surface">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {filteredProjects.map((project, idx) => (
@@ -200,8 +206,8 @@ export default function Portfolio() {
           project={{
             ...selectedProject,
             category: selectedProject.division,
-            client: "COMCOM Group Portfolio",
-            year: "Documented Achievement",
+            client: "COMCOM Group International",
+            year: t(`data.portfolio.${selectedProject.id}.year`, selectedProject.year || "2026–2027"),
             deliverables: selectedProject.highlights,
             gallery: selectedProject.gallery,
             externalUrl: selectedProject.externalUrl

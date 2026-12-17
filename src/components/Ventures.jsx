@@ -1,7 +1,7 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
 import { proprietaryLabels, digitalMagazines, podcastData } from '../data/agencyData';
-import { ArrowUpRight, BookOpen, Mic, ExternalLink } from 'lucide-react';
+import { ArrowUpRight, BookOpen, Mic, ExternalLink, Radio } from 'lucide-react';
 import { useReveal } from '../hooks/useReveal';
 
 const SpotifyIcon = ({ className = "w-4 h-4" }) => (
@@ -134,10 +134,11 @@ export default function Ventures() {
   const [headerRef2, headerVisible2] = useReveal();
 
   return (
-    <section id="labels-publishing" className="relative py-28 bg-surface-base border-t border-border-subtle">
+    <section id="media-ventures" className="relative py-28 bg-surface-base border-t border-border-subtle">
+      <div id="labels-publishing" className="absolute -top-20" />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-24">
 
-        {/* Part 1: Proprietary Specialized Labels */}
+        {/* Part 1: 5 Proprietary Specialized Labels */}
         <div>
           <div ref={headerRef1} className={`reveal-blur ${headerVisible1 ? 'is-visible' : ''} max-w-3xl mb-16 space-y-3`}>
             <span className="eyebrow block">
@@ -158,7 +159,7 @@ export default function Ventures() {
           </div>
         </div>
 
-        {/* Part 2: Digital Media Publishing Platforms & Podcast Network */}
+        {/* Part 2: 4 Digital Magazines & Original Podcast Network */}
         <div id="media">
           <div ref={headerRef2} className={`reveal-blur ${headerVisible2 ? 'is-visible' : ''} max-w-3xl mb-16 space-y-3`}>
             <span className="eyebrow block">
@@ -168,24 +169,24 @@ export default function Ventures() {
               {t('ventures.magazinesTitle')}
             </h2>
             <p className="text-ink-secondary text-sm sm:text-base leading-relaxed">
-              {t('ventures.desc')}
+              {t('ventures.mediaDesc')}
             </p>
           </div>
 
-          {/* 4 Magazines Grid */}
+          {/* 4 Digital Magazines Grid */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
             {digitalMagazines.map((mag, idx) => (
               <MagazineCard key={mag.name} mag={mag} idx={idx} />
             ))}
           </div>
 
-          {/* Featured Podcast Production Banner: Drawers (أدراج) by Rola Khayat & Énergie + */}
-          <div id="podcast" className="card-surface p-6 sm:p-8 lg:p-10 border border-accent/40 rounded-sm relative overflow-hidden shadow-2xl group">
+          {/* Featured Original Podcast Network Banner */}
+          <div id="podcast" className="card-surface p-6 sm:p-8 lg:p-10 border border-accent/40 rounded-sm relative overflow-hidden shadow-2xl group space-y-8">
             <div className="absolute -right-20 -bottom-20 w-80 h-80 bg-accent/15 rounded-full blur-3xl pointer-events-none group-hover:bg-accent/25 transition-all" />
-            
+
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
-              
-              {/* Podcast Cover Artwork using adraj.jpg */}
+
+              {/* Podcast Cover Artwork */}
               <div className="lg:col-span-4 flex justify-center">
                 <div className="relative w-full max-w-[320px] aspect-square rounded-sm overflow-hidden border border-border-default shadow-2xl group/img bg-void">
                   <img
@@ -196,7 +197,7 @@ export default function Ventures() {
                     className="w-full h-full object-cover transition-transform duration-700 group-hover/img:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-void/90 via-void/10 to-transparent pointer-events-none" />
-                  
+
                   <div className="absolute top-3 left-3">
                     <span className="badge-mono text-[9px] bg-void/80 backdrop-blur-md text-accent-strong border border-accent/30">
                       {t('ventures.officialArtwork')}
@@ -204,20 +205,20 @@ export default function Ventures() {
                   </div>
 
                   <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between text-xs font-mono text-ink-primary">
-                    <div className="flex items-center gap-2">
-                      <div className="p-1 rounded-full bg-accent text-white">
+                    <div className="flex items-center gap-2 min-w-0">
+                      <div className="p-1 rounded-full bg-accent text-white shrink-0">
                         <Mic className="w-3 h-3" />
                       </div>
                       <span className="font-semibold text-[11px] truncate">{podcastData.flagshipTitle}</span>
                     </div>
-                    <span className="text-[10px] text-ink-tertiary font-mono">{t('ventures.season01')}</span>
+                    <span className="text-[10px] text-ink-tertiary font-mono shrink-0">{t('ventures.season01')}</span>
                   </div>
                 </div>
               </div>
 
               {/* Podcast Details */}
               <div className="lg:col-span-5 space-y-4">
-                <div className="flex items-center gap-2.5">
+                <div className="flex flex-wrap items-center gap-2.5">
                   <div className="p-1.5 rounded-sm bg-accent/20 border border-accent/40 text-accent-strong">
                     <Mic className="w-4 h-4" />
                   </div>
@@ -231,25 +232,28 @@ export default function Ventures() {
 
                 <div>
                   <h3 className="font-display font-medium text-2xl sm:text-4xl text-ink-primary tracking-tight">
-                    "{podcastData.flagshipTitle}" <span className="text-ink-secondary font-normal text-lg sm:text-xl block sm:inline">by {podcastData.host}</span>
+                    "{podcastData.flagshipTitle}"{' '}
+                    <span className="text-ink-secondary font-normal text-lg sm:text-xl block sm:inline">
+                      {t('ventures.hostedBy', { host: podcastData.host })}
+                    </span>
                   </h3>
-                  <div className="text-xs font-mono text-accent-strong mt-1">
-                    {t('ventures.featuredSeries', { secondary: podcastData.secondaryPodcast })}
+                  <div className="text-xs font-mono text-accent-strong mt-1.5">
+                    {t('ventures.featuredSeriesLine')}
                   </div>
                 </div>
 
-                {/* Poetic Arabic Quote */}
+                {/* Poetic Arabic & English Quote */}
                 <div className="p-4 rounded-sm bg-void/90 border border-border-subtle border-r-2 border-r-accent">
                   <p className="text-sm sm:text-base text-ink-primary font-serif italic text-right leading-relaxed font-arabic" dir="rtl">
                     "{podcastData.quoteAr}"
                   </p>
                   <p className="text-xs text-ink-tertiary mt-2 leading-relaxed">
-                    "{podcastData.quoteEn}"
+                    "{t('ventures.podcastQuote', podcastData.quoteEn)}"
                   </p>
                 </div>
               </div>
 
-              {/* Streaming Badges with Branded Platform Icons */}
+              {/* Streaming Badges */}
               <div className="lg:col-span-3 flex flex-col gap-2.5 w-full">
                 <a
                   href={podcastData.links.spotify}
@@ -315,6 +319,37 @@ export default function Ventures() {
                   </div>
                   <ExternalLink className="w-3.5 h-3.5 text-blue-400/80 group-hover/link:text-white flex-shrink-0 transition-transform group-hover/link:translate-x-0.5" />
                 </a>
+              </div>
+            </div>
+
+            {/* 4 Original Podcasts & Media Series Strip */}
+            <div className="relative z-10 pt-6 border-t border-border-subtle">
+              <div className="flex items-center gap-2 mb-4">
+                <Radio className="w-3.5 h-3.5 text-accent-strong" />
+                <span className="font-mono text-[11px] uppercase tracking-widest text-ink-primary font-semibold">
+                  {t('ventures.podcastSlateTitle')}
+                </span>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                {podcastData.series.map((show, idx) => (
+                  <div
+                    key={show.id}
+                    className="p-4 rounded-sm bg-void/80 border border-border-subtle hover:border-accent/40 transition-colors space-y-1.5"
+                  >
+                    <div className="font-mono text-[10px] uppercase tracking-wider text-accent-strong">
+                      {t(`data.ventures.podcasts.${show.id}.location`, show.location)}
+                    </div>
+                    <div className="font-display font-medium text-base text-ink-primary">
+                      {t(`data.ventures.podcasts.${show.id}.title`, show.title)}
+                    </div>
+                    <div className="font-mono text-[11px] text-ink-tertiary">
+                      {t(`data.ventures.podcasts.${show.id}.format`, show.format)}
+                    </div>
+                    <p className="text-xs text-ink-secondary leading-relaxed pt-1">
+                      {t(`data.ventures.podcasts.${show.id}.description`, show.description)}
+                    </p>
+                  </div>
+                ))}
               </div>
             </div>
           </div>

@@ -1,12 +1,12 @@
 import React, { useState, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { agencyInfo, navLinks } from '../data/agencyData';
-import { Menu, X, ArrowUpRight, MessageCircle } from 'lucide-react';
+import { Menu, X, ArrowUpRight, MessageCircle, Lock } from 'lucide-react';
 import comcomLogo from '../images/comcomadjutlogo.png';
 import LanguageSwitcher from './LanguageSwitcher';
 import { SUPPORTED_LOCALES, LOCALE_META } from '../i18n/config';
 
-export default function Navbar() {
+export default function Navbar({ onOpenDataRoom }) {
   const { t, i18n } = useTranslation();
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -123,14 +123,14 @@ export default function Navbar() {
               </div>
             </a>
 
-            {/* ── Center: Primary Navigation Links (Desktop >= lg) ── */}
-            <nav className="hidden lg:flex items-center gap-1 xl:gap-2 p-1.5 rounded-full bg-white/[0.03] border border-white/[0.07] backdrop-blur-md shadow-inner shrink-0">
+            {/* ── Center: Primary 5-Pillar Navigation Links (Desktop >= lg) ── */}
+            <nav aria-label={t('navbar.navigation')} className="hidden lg:flex items-center gap-0.5 xl:gap-1.5 p-1.5 rounded-full bg-white/[0.03] border border-white/[0.07] backdrop-blur-md shadow-inner shrink-0">
               {navLinks.map((link) => (
                 <a
                   key={link.labelKey}
                   href={link.href}
                   onClick={() => setActiveLink(link.href)}
-                  className={`whitespace-nowrap text-xs xl:text-sm font-medium px-2.5 xl:px-3.5 py-1.5 rounded-full transition-all duration-200 select-none ${activeLink === link.href
+                  className={`whitespace-nowrap text-[11px] xl:text-xs font-medium px-2.5 xl:px-3 py-1.5 rounded-full transition-all duration-200 select-none ${activeLink === link.href
                       ? 'text-white bg-white/[0.1] shadow-sm'
                       : 'text-zinc-400 hover:text-white hover:bg-white/[0.05]'
                     }`}
@@ -141,30 +141,20 @@ export default function Navbar() {
             </nav>
 
             {/* ── End: Action Items & CTAs (Desktop >= lg) ── */}
-            <div className="hidden lg:flex items-center gap-2.5 shrink-0">
+            <div className="hidden lg:flex items-center gap-2 shrink-0">
               {/* Language Switcher Dropdown */}
               <LanguageSwitcher />
 
-              {/* WhatsApp Quick Desk */}
-              <a
-                href={agencyInfo.whatsappUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-[12px] font-medium text-zinc-300 hover:text-white bg-white/[0.03] hover:bg-white/[0.08] border border-white/10 hover:border-white/20 transition-all duration-200 shadow-sm"
-                title={t('navbar.whatsappAria')}
+              {/* Investor Data Room Trigger */}
+              <button
+                type="button"
+                onClick={onOpenDataRoom}
+                className="group relative inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-[12px] font-semibold text-black bg-white hover:bg-zinc-100 transition-all duration-200 shadow-[0_0_20px_-3px_rgba(255,255,255,0.25)] hover:shadow-[0_0_25px_-2px_rgba(255,255,255,0.45)]"
               >
-                <MessageCircle className="w-3.5 h-3.5 text-emerald-400" />
-                <span>{t('navbar.whatsapp')}</span>
-              </a>
-
-              {/* Primary High-Contrast Contact Button */}
-              <a
-                href="#contact"
-                className="group relative inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-[12px] font-semibold text-black bg-white hover:bg-zinc-100 transition-all duration-200 shadow-[0_0_20px_-3px_rgba(255,255,255,0.25)] hover:shadow-[0_0_25px_-2px_rgba(255,255,255,0.45)]"
-              >
-                <span>{t('navbar.contact')}</span>
+                <Lock className="w-3.5 h-3.5 text-accent" />
+                <span>{t('navbar.dataRoom')}</span>
                 <ArrowUpRight className="w-3.5 h-3.5 text-black/70 rtl-flip group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-200" />
-              </a>
+              </button>
             </div>
 
             {/* ── Mobile Trigger (Clean burger toggle on screens < lg) ── */}
@@ -246,8 +236,21 @@ export default function Navbar() {
 
             </div>
 
-            {/* Bottom Section: WhatsApp Direct Desk + High-Contrast Contact CTA */}
+            {/* Bottom Section: Investor Data Room + WhatsApp Direct Desk + Contact CTA */}
             <div className="pt-6 mt-6 border-t border-white/[0.08] flex flex-col gap-3">
+              <button
+                type="button"
+                onClick={() => {
+                  setMobileMenuOpen(false);
+                  if (onOpenDataRoom) onOpenDataRoom();
+                }}
+                className="w-full flex items-center justify-center gap-2 px-4 py-3.5 rounded-full text-sm font-semibold text-black bg-white hover:bg-zinc-200 transition-all shadow-lg"
+              >
+                <Lock className="w-4 h-4 text-accent" />
+                <span>{t('navbar.dataRoomFull')}</span>
+                <ArrowUpRight className="w-4 h-4 rtl-flip" />
+              </button>
+
               <a
                 href={agencyInfo.whatsappUrl}
                 target="_blank"
@@ -256,15 +259,6 @@ export default function Navbar() {
               >
                 <MessageCircle className="w-4 h-4 text-emerald-400" />
                 <span>{t('navbar.whatsappFull')}</span>
-              </a>
-
-              <a
-                href="#contact"
-                onClick={() => setMobileMenuOpen(false)}
-                className="w-full flex items-center justify-center gap-2 px-4 py-3.5 rounded-full text-sm font-semibold text-black bg-white hover:bg-zinc-200 transition-all shadow-lg"
-              >
-                <span>{t('navbar.contact')}</span>
-                <ArrowUpRight className="w-4 h-4 rtl-flip" />
               </a>
 
               <div className="pt-2 text-center text-[11px] text-zinc-500 font-mono">

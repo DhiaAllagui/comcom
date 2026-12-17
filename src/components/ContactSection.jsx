@@ -1,7 +1,7 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { useTranslation, Trans } from 'react-i18next';
 import { agencyInfo } from '../data/agencyData';
-import { MessageCircle, Send, CheckCircle2 } from 'lucide-react';
+import { MessageCircle, Send, CheckCircle2, Lock, ShieldCheck, ArrowUpRight } from 'lucide-react';
 import confetti from 'canvas-confetti';
 import { useReveal } from '../hooks/useReveal';
 import { HourglassSpinner } from './HourglassSpinner';
@@ -19,7 +19,7 @@ const departmentContacts = [
   { key: "advertising", name: "COMCOM Advertising & Media", email: "contact@comcomgroupcompany.com", phone: "+971 55 343 8881" },
 ];
 
-export default function ContactSection() {
+export default function ContactSection({ selectedDepartment, prefilledBrief, onOpenDataRoom }) {
   const { t } = useTranslation();
   const [formData, setFormData] = useState({
     name: '',
@@ -30,6 +30,22 @@ export default function ContactSection() {
     brief: '',
     website: '', // honeypot — real users never fill this; bots usually do
   });
+
+  useEffect(() => {
+    if (selectedDepartment) {
+      setFormData((prev) => ({ ...prev, department: selectedDepartment }));
+    }
+  }, [selectedDepartment]);
+
+  useEffect(() => {
+    if (prefilledBrief) {
+      setFormData((prev) => ({
+        ...prev,
+        department: 'Group Headquarters',
+        brief: prefilledBrief,
+      }));
+    }
+  }, [prefilledBrief]);
 
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
@@ -70,12 +86,12 @@ export default function ContactSection() {
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({
           access_key: ACCESS_KEY,
-          subject: `New enquiry — ${formData.department}`,
+          subject: `New enquiry: ${formData.department}`,
           from_name: 'COMCOM Group website',
           name: formData.name,
           email: formData.email,
           phone: formData.phone,
-          company: formData.company || '—',
+          company: formData.company || '-',
           department: formData.department,
           message: formData.brief || '(no additional detail provided)',
         }),
@@ -130,7 +146,7 @@ export default function ContactSection() {
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Header */}
-        <div ref={headerRef} className={`reveal-blur ${headerVisible ? 'is-visible' : ''} text-center max-w-3xl mx-auto mb-20`}>
+        <div ref={headerRef} className={`reveal-blur ${headerVisible ? 'is-visible' : ''} text-center max-w-3xl mx-auto mb-14`}>
           <span className="eyebrow block mb-3">
             {t('contact.eyebrow')}
           </span>
@@ -140,6 +156,36 @@ export default function ContactSection() {
           <p className="text-ink-secondary text-sm sm:text-base leading-relaxed">
             {t('contact.desc')}
           </p>
+        </div>
+
+        {/* Dedicated Investor & Institutional Portal (Data Room) Entry Banner */}
+        <div id="investor-portal" className="card-surface p-6 sm:p-8 mb-12 border border-accent/35 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div className="space-y-2 max-w-2xl">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="badge-mono">
+                <ShieldCheck className="w-3.5 h-3.5" />
+                {t('dataRoom.eyebrow')}
+              </span>
+              <span className="font-mono text-[11px] text-ink-tertiary">
+                Delaware #10321177 · EIN 98-1880888 · Ajman #5643 · RNE #1275760R
+              </span>
+            </div>
+            <h3 className="font-display font-medium text-2xl text-ink-primary">
+              {t('dataRoom.bannerTitle')}
+            </h3>
+            <p className="text-xs sm:text-sm text-ink-secondary leading-relaxed">
+              {t('dataRoom.bannerDesc')}
+            </p>
+          </div>
+          <button
+            type="button"
+            onClick={onOpenDataRoom}
+            className="btn-primary whitespace-nowrap inline-flex items-center justify-center gap-2.5 uppercase tracking-widest font-mono text-xs !py-3.5 !px-6 shrink-0"
+          >
+            <Lock className="w-3.5 h-3.5" />
+            <span>{t('hero.ctaSecondary')}</span>
+            <ArrowUpRight className="w-4 h-4 rtl-flip" />
+          </button>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">

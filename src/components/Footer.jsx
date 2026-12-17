@@ -1,7 +1,7 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
 import { agencyInfo, footerHubs } from '../data/agencyData';
-import { MessageCircle } from 'lucide-react';
+import { MessageCircle, Lock } from 'lucide-react';
 
 const InstagramIcon = () => (
   <svg className="w-4 h-4 fill-none stroke-current" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" viewBox="0 0 24 24">
@@ -24,14 +24,14 @@ const FacebookIcon = () => (
   </svg>
 );
 
-export default function Footer() {
+export default function Footer({ onOpenDataRoom }) {
   const { t } = useTranslation();
 
   return (
     <footer className="relative bg-void border-t border-border-subtle pt-20 pb-12">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
-        {/* ── 4 Hub Pillars (USA, UAE, Tunisia, KSA) ── */}
+        {/* ── 5 Strategic Hub Pillars (USA, UAE, Tunisia, KSA, Europe) ── */}
         <div className="mb-16 pb-12 border-b border-border-subtle">
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 mb-8">
             <div>
@@ -42,24 +42,37 @@ export default function Footer() {
                 {t('footer.title')}
               </h3>
             </div>
+
+            {onOpenDataRoom && (
+              <button
+                type="button"
+                onClick={onOpenDataRoom}
+                className="btn-secondary text-xs font-mono uppercase tracking-wider !py-2.5 !px-4 inline-flex items-center gap-2"
+              >
+                <Lock className="w-3.5 h-3.5 text-accent-strong" />
+                <span>{t('navbar.dataRoomFull')}</span>
+              </button>
+            )}
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">
             {footerHubs.map((hub, idx) => (
               <div
-                key={idx}
-                className="card-surface p-5 border border-border-subtle hover:border-accent/30 transition-all rounded-sm space-y-2"
+                key={hub.id}
+                className="card-surface p-5 border border-border-subtle hover:border-accent/30 transition-all rounded-sm flex flex-col justify-between space-y-3"
               >
-                <div className="text-xs font-mono text-accent-strong font-bold uppercase tracking-wider">
-                  {t(`data.footerHubs.${idx}.title`, hub.title)}
+                <div className="space-y-2">
+                  <div className="text-[11px] font-mono text-accent-strong font-bold uppercase tracking-wider">
+                    {t(`data.footerHubs.${idx}.title`, hub.title)}
+                  </div>
+                  <div className="font-display font-medium text-sm text-ink-primary leading-snug">
+                    {t(`data.footerHubs.${idx}.entity`, hub.entity)}
+                  </div>
+                  <div className="font-mono text-[11px] text-ink-tertiary leading-snug">
+                    {t(`data.footerHubs.${idx}.address`, hub.address)}
+                  </div>
                 </div>
-                <div className="font-display font-medium text-base text-ink-primary">
-                  {t(`data.footerHubs.${idx}.entity`, hub.entity)}
-                </div>
-                <div className="font-mono text-[11px] text-ink-tertiary">
-                  {t(`data.footerHubs.${idx}.address`, hub.address)}
-                </div>
-                <div className="pt-2 border-t border-border-subtle font-mono text-[10px] text-accent-strong">
+                <div className="pt-2 border-t border-border-subtle font-mono text-[10px] text-accent-strong leading-snug">
                   {t(`data.footerHubs.${idx}.registration`, hub.registration)}
                 </div>
               </div>
@@ -103,6 +116,10 @@ export default function Footer() {
               {t('footer.mission')}
             </p>
 
+            <p className="text-ink-tertiary/90 text-[11px] font-mono leading-relaxed max-w-md">
+              {t('footer.registrationNotice')}
+            </p>
+
             <div className="flex items-center gap-3">
               <a
                 href={agencyInfo.whatsappUrl}
@@ -143,7 +160,7 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Operating Divisions */}
+          {/* 8 Operating Divisions */}
           <div className="space-y-3">
             <h4 className="font-display font-medium text-xs uppercase tracking-widest text-ink-primary mb-4">
               {t('footer.divisionsTitle')}
@@ -160,23 +177,23 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Proprietary Labels & Podcasts */}
+          {/* 5 Proprietary Labels & 4 Podcasts */}
           <div className="space-y-3">
             <h4 className="font-display font-medium text-xs uppercase tracking-widest text-ink-primary mb-4">
-              {t('navbar.links.labelsMedia')}
+              {t('footer.labelsPodcastsTitle')}
             </h4>
             <ul className="space-y-2 text-xs text-ink-tertiary">
-              <li><a href="#podcast" className="hover:text-accent-strong transition-colors font-medium text-ink-primary">★ Podcast: Drawers (أدراج)</a></li>
-              <li><a href="#podcast" className="hover:text-accent-strong transition-colors">★ Podcast: Énergie +</a></li>
-              <li><a href="#labels-publishing" className="hover:text-accent-strong transition-colors">CIA (Central Influencers Agency)</a></li>
-              <li><a href="#labels-publishing" className="hover:text-ink-primary transition-colors">Influencers International Academy</a></li>
-              <li><a href="#labels-publishing" className="hover:text-ink-primary transition-colors">Start Up Academy</a></li>
-              <li><a href="#labels-publishing" className="hover:text-ink-primary transition-colors">IMS (Medical Services)</a></li>
-              <li><a href="#tunisia-lab" className="hover:text-accent-strong transition-colors">{t('navbar.links.tunisiaLab')}</a></li>
+              <li><a href="#media-ventures" className="hover:text-accent-strong transition-colors">CIA (Central Influencers Agency)</a></li>
+              <li><a href="#media-ventures" className="hover:text-ink-primary transition-colors">Influencers International Academy</a></li>
+              <li><a href="#media-ventures" className="hover:text-ink-primary transition-colors">Start Up Academy</a></li>
+              <li><a href="#media-ventures" className="hover:text-ink-primary transition-colors">IMS (International Medical Services)</a></li>
+              <li><a href="#media-ventures" className="hover:text-ink-primary transition-colors">ITS (International Tourism Services)</a></li>
+              <li className="pt-1.5 border-t border-border-subtle"><a href="#podcast" className="hover:text-accent-strong transition-colors font-medium text-ink-primary">★ Adraj – Drawers · Énergie +</a></li>
+              <li><a href="#podcast" className="hover:text-accent-strong transition-colors">★ Ga3da Stream · Rubu' Qarn Music</a></li>
             </ul>
           </div>
 
-          {/* Digital Publishing & Corporate Contacts */}
+          {/* 4 Digital Magazines & Corporate Contacts */}
           <div className="space-y-4 font-mono text-xs text-ink-tertiary">
             <div>
               <h4 className="font-display font-medium text-xs uppercase tracking-widest text-ink-primary mb-3">
@@ -192,11 +209,11 @@ export default function Footer() {
 
             <div className="pt-2 border-t border-border-subtle space-y-1">
               <div className="text-ink-primary font-semibold">{t('contact.title')}</div>
-              <a href="mailto:contact@comcomgroupcompany.com" className="block text-ink-secondary hover:text-accent-strong transition-colors">
-                contact@comcomgroupcompany.com
+              <a href={`mailto:${agencyInfo.email}`} className="block text-ink-secondary hover:text-accent-strong transition-colors">
+                {agencyInfo.email}
               </a>
               <a href="tel:+971553438881" className="block text-ink-secondary hover:text-accent-strong transition-colors">
-                +971 55 343 8881
+                {agencyInfo.phone}
               </a>
             </div>
           </div>
@@ -208,10 +225,18 @@ export default function Footer() {
           <div>
             {t('footer.copyright', { year: new Date().getFullYear() })}
           </div>
-          <div className="flex items-center gap-6">
-            <span className="text-ink-secondary">comcomgroupcompany.com</span>
+          <div className="flex flex-wrap items-center gap-4 sm:gap-6">
+            <span className="text-ink-secondary">{agencyInfo.domain}</span>
             <span>·</span>
-            <a href="#about" className="hover:text-ink-primary transition-colors">{t('hero.ctaSecondary')}</a>
+            {onOpenDataRoom && (
+              <>
+                <button type="button" onClick={onOpenDataRoom} className="hover:text-accent-strong transition-colors">
+                  {t('navbar.dataRoom')}
+                </button>
+                <span>·</span>
+              </>
+            )}
+            <a href="#about" className="hover:text-ink-primary transition-colors">{t('navbar.links.theGroup')}</a>
             <span>·</span>
             <a href="#contact" className="hover:text-ink-primary transition-colors">{t('navbar.contact')}</a>
           </div>

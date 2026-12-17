@@ -2,15 +2,16 @@
   "navbar": {
     "brandName": "COMCOM GROUP",
     "brandBadge": "International",
-    "brandSubtitle": "Holding du Delaware · Opérations Mondiales",
+    "brandSubtitle": "Holding du Delaware · Puissance Créative & d'Impact",
     "links": {
-      "theHolding": "La Holding",
-      "triEngine": "Tri-Moteur",
-      "divisions": "8 Divisions",
-      "labelsMedia": "Labels & Médias",
-      "tunisiaLab": "Lab Tunisie",
-      "flagship": "Phare 2026–27"
+      "theGroup": "Le Groupe",
+      "studiosProduction": "Studios & Production",
+      "liveExperiences": "Expériences Live & Expos",
+      "mediaVentures": "Médias, Influence & Ventures",
+      "contactPortal": "Contact & Portail Investisseurs"
     },
+    "dataRoom": "Data Room",
+    "dataRoomFull": "Accéder à la Data Room Investisseurs",
     "whatsapp": "WhatsApp",
     "whatsappFull": "Bureau de Production WhatsApp",
     "whatsappAria": "WhatsApp Direct",
@@ -18,123 +19,118 @@
     "navigation": "Navigation",
     "openMenu": "Ouvrir le Menu",
     "closeMenu": "Fermer le Menu",
-    "legalLine": "COMCOM GROUP LLC · Delaware n°10321177"
+    "legalLine": "COMCOM GROUP LLC · Delaware n°10321177 · EIN 98-1880888"
   },
   "hero": {
-    "quickJump": "Notre méthode",
+    "quickJump": "Explorer Nos Moteurs",
+    "eyebrow": "GROUPE INTERNATIONAL DE MÉDIAS, D'EXPÉRIENCES LIVE & DE DIVERTISSEMENT",
     "title": {
-      "prefix": "Nous produisons",
-      "line2": "pour les marques, institutions",
-      "line3": "et gouvernements.",
-      "rotating": [
-        "des films.",
-        "des événements.",
-        "des campagnes.",
-        "des émissions.",
-        "des sommets.",
-        "des podcasts.",
-        "des expos."
-      ]
+      "line1": "Architectes d'Expériences.",
+      "line2": "Créateurs de Contenu.",
+      "line3": "Accélérateurs d'Impact."
     },
-    "subheadline": "COMCOM Group est une société internationale de production média et d'événements live. Nous gérons tout en interne — de la première idée aux caméras, à la scène, aux équipes et à la diffusion — aux États-Unis, aux Émirats Arabes Unis, en Tunisie et en Arabie Saoudite.",
-    "ctaPrimary": "Voir nos services",
-    "ctaSecondary": "Démarrer un projet",
-    "partnerTrackRecord": "Ils nous ont fait confiance :",
+    "corePrinciple": "Nous Concevons. Nous Produisons. Nous Amplifions. Nous Déployons.",
+    "subheadline": "Une holding transcontinentale reliant les États-Unis, les Émirats Arabes Unis, la Tunisie et l'Arabie Saoudite pour concevoir, produire, amplifier et développer des médias transformateurs, des événements live et des ventures commerciales.",
+    "ctaPrimary": "Explorer Nos Moteurs",
+    "ctaSecondary": "Accéder à la Data Room Investisseurs",
+    "partnerTrackRecord": "Scènes phares & institutions :",
     "stats": {
       "attendees": {
-        "label": "Personnes touchées lors de nos événements",
-        "detail": "Sommets, expositions et tournées à ce jour"
+        "label": "Participants & Festivaliers Mobilisés",
+        "detail": "Sommets, expositions, festivals et tournées"
       },
       "audience": {
-        "label": "Audience numérique",
-        "detail": "Vues et impressions sur nos canaux médias"
+        "label": "Portée Numérique & Interactions Multi-Plateformes",
+        "detail": "Vues, impressions et syndication créateurs"
       },
       "presence": {
-        "label": "Pays",
-        "detail": "États-Unis, Émirats Arabes Unis, Tunisie et Arabie Saoudite"
+        "valueSuffix": "Hubs Opérationnels",
+        "label": "Présence Transcontinentale",
+        "detail": "USA, EAU, Tunisie, Arabie Saoudite (+ Liaison Europe en cours)"
       },
       "inHouse": {
-        "label": "Production",
-        "detail": "Concept, équipes, scène et diffusion sous un même toit"
+        "valueSuffix": "En Interne",
+        "label": "Exécution de Bout en Bout",
+        "detail": "Concept → Studios → Régie Live"
       }
     },
     "ticker": [
-      "Enregistrée au Delaware, États-Unis",
-      "Licenciée à Ajman Media City, EAU",
-      "Studios à Tunis, Tunisie",
-      "Bureau de Riyad, Arabie Saoudite",
-      "8 divisions opérationnelles",
-      "500K+ personnes touchées lors de nos événements",
-      "10M+ d’audience numérique",
-      "Arab African Investment Conference — Riyad",
-      "Podcasts originaux : Drawers (أدراج) & Énergie +"
-    ],
-    "eyebrow": "Production média · Événements live · Croissance de marque",
-    "brandStatement": "Architectes d'Élan"
+      "COMCOM Group LLC · Dossier Delaware n°10321177",
+      "IRS EIN 98-1880888",
+      "ComCom FZC LLC · Licence Ajman Media City n°5643",
+      "Winkom SARL · Lab Créatif & Ingénierie Tunis (RNE n°1275760R)",
+      "+500 000 Participants & Festivaliers Mobilisés",
+      "+10 000 000 de Portée Numérique Multi-Plateformes",
+      "Tunisian Nights in Dubai · Jan–Mar 2027",
+      "French Touch VIP Dinner · Palazzo Versace Dubaï · 9 Avril 2027",
+      "Global Village Tunisia · Tunis · 10–17 Juillet 2027",
+      "The Pet Carpet Dubaï · 23–30 Octobre 2027",
+      "Arab African Investment Conference (AAIC) · Riyad",
+      "Podcasts Originaux : Adraj – Drawers · Énergie + · Ga3da Stream · Rubu' Qarn Music"
+    ]
   },
   "audience": {
-    "eyebrow": "Avec qui nous travaillons",
-    "title": "Travailler avec le Groupe COMCOM",
-    "desc": "Choisissez la description qui vous correspond le mieux et nous vous orienterons vers la bonne équipe.",
+    "eyebrow": "Orientation par Profil",
+    "title": "Trois Parcours avec COMCOM Group",
+    "desc": "Sélectionnez le profil correspondant à votre organisation pour accéder directement à nos équipes de production, d'événementiel ou de gouvernance.",
     "paths": {
       "brands": {
-        "title": "Pour Marques & Gouvernements",
-        "badge": "Marques & gouvernements",
-        "desc": "Sommets souverains, pavillons d'expositions universelles et amplification numérique multi-territoires.",
-        "cta": "Organiser un événement ou une campagne"
+        "title": "Marques & Institutions",
+        "badge": "Sponsoring & Campagnes",
+        "desc": "Sponsorings, pavillons d'exposition et campagnes d'influence multi-territoires à impact mesurable.",
+        "cta": "Explorer Sponsorings & Campagnes"
       },
       "promoters": {
-        "title": "Pour Promoteurs & Diffuseurs",
-        "badge": "Production technique",
-        "desc": "Cars régie de diffusion, volumes LED incurvés de 180m²+, acoustique de stade et logistique clé en main.",
-        "cta": "Demander un appui de production"
+        "title": "Promoteurs & Diffuseurs",
+        "badge": "Studios & Régie Live",
+        "desc": "Production clé en main, studios 4K/8K, festivals culturels et régie live exécutés 100% en interne.",
+        "cta": "Réserver Studios & Régie Live"
       },
       "investors": {
-        "title": "Pour Partenaires Institutionnels",
-        "badge": "Partenariats",
-        "desc": "Gouvernance de holding Delaware, conformité multi-marchés et actifs culturels audités.",
-        "cta": "Parler à notre équipe"
+        "title": "Investisseurs & Partenaires Souverains",
+        "badge": "Gouvernance & Data Room",
+        "desc": "Gouvernance de holding américaine (Delaware #10321177), conformité internationale et Data Room sécurisée.",
+        "cta": "Accéder à la Data Room"
       }
     }
   },
   "services": {
-    "engineEyebrow": "Ce que nous faisons",
-    "engineTitle": "Trois volets de notre activité",
-    "engineDesc": "Notre travail se divise en trois volets. Nous réalisons des films et des émissions, nous organisons des événements en direct, et nous développons l'audience des marques qui nous font confiance. Nous les appelons nos trois moteurs, et la plupart des projets en mobilisent plusieurs.",
-    "capabilities": "Capacités :",
-    "infrastructure": "Infrastructure Tri-Moteur",
-    "deployEngine": "Voir ces réalisations",
-    "divisionsEyebrow": "Notre organisation",
-    "divisionsTitle": "8 Divisions Opérationnelles Spécialisées",
-    "divisionsDesc": "Des entités spécialisées autonomes opérant sous une gouvernance unifiée de holding au Delaware, excellant dans les disciplines créatives, techniques, événementielles et commerciales.",
-    "exploreDivision": "Voir cette division",
-    "allDivisions": "Toutes les Divisions",
+    "engineEyebrow": "Le Modèle Tri-Moteur",
+    "engineTitle": "Studios, Expériences Live & Moteur de Croissance",
+    "engineDesc": "Chaque projet mobilise trois moteurs opérationnels intégrés, combinant nos studios internes, notre régie événementielle clé en main et notre puissance d'amplification sous une gouvernance unifiée.",
+    "capabilities": "Capacités Clés :",
+    "viewEngineDivisions": "Filtrer les divisions ↓",
+    "deployEngine": "Initier un Brief",
+    "divisionsEyebrow": "8 Divisions Opérationnelles",
+    "divisionsTitle": "Structurées au Cœur de Nos Trois Moteurs",
+    "divisionsDesc": "Nos huit divisions spécialisées demeurent directement accessibles et coordonnées au sein de l'architecture Tri-Moteur.",
+    "allDivisions": "Les 8 Divisions",
+    "engineFilters": {
+      "production": "01 · Moteur Production",
+      "event": "02 · Moteur Événementiel",
+      "growth": "03 · Moteur Croissance"
+    },
     "engineNumber": "Moteur {{num}}",
-    "corePillarsLabel": "8 Piliers Majeurs"
+    "engineShort": "Moteur {{num}}",
+    "corePillarsLabel": "8 Divisions Clés"
   },
   "ventures": {
-    "eyebrow": "Nos propres filiales",
-    "title": "Projets Phares & Médias Culturels",
-    "desc": "Propriété intellectuelle originale, magazines numériques à fort engagement, gestion de talents et productions culturelles primées.",
-    "podcastBadge": "Podcast Vidéo Phare Original",
-    "podcastQuote": "En chacun de nous se cachent des choses que nous avons gardées au fond de nous — des choses que nous ne pouvions pas lâcher, et des mots que nous n'avons jamais eu le courage de prononcer. Nous les avons laissés rangés dans des tiroirs.",
-    "podcastHost": "Animé par Ghada Chouiref",
-    "listenWatch": "Écoutez et Regardez sur les Plateformes Officielles :",
-    "spotify": "Podcast Spotify",
-    "youtube": "Chaîne YouTube",
-    "instagram": "Instagram",
-    "tiktok": "TikTok",
-    "facebook": "Facebook",
-    "magazinesTitle": "Pôles d'Édition Numérique",
-    "labelsTitle": "Labels Créatifs Propriétaires",
+    "eyebrow": "Médias, Influence & Ventures",
+    "title": "5 Labels Propriétaires & Plateformes Spécialisées",
+    "desc": "Management de créateurs, académies certifiées, incubation de startups, services médicaux transfrontaliers et tourisme d'affaires sur mesure.",
+    "mediaEyebrow": "Édition Numérique & Audio Original",
+    "magazinesTitle": "4 Magazines Numériques & Podcasts Originaux",
+    "mediaDesc": "Médias éditoriaux propriétaires et formats vidéo-podcasts originaux conçus pour informer, divertir et amplifier notre écosystème international.",
+    "podcastQuote": "En chacun de nous se cachent des choses que nous avons gardées au fond de nous : des choses que nous ne pouvions pas lâcher, et des mots que nous n'avons jamais eu le courage de prononcer. Nous les avons laissés rangés dans des tiroirs.",
+    "hostedBy": "par {{host}}",
     "inquire": "Demande",
-    "proprietaryIp": "PI Propriétaire",
-    "digitalIssue": "Édition Numérique",
-    "mediaEyebrow": "Médias numériques",
+    "proprietaryIp": "Label Propriétaire",
+    "digitalIssue": "Magazine Numérique",
     "officialArtwork": "VISUEL OFFICIEL DU SHOW",
-    "season01": "Saison 01",
-    "podcastNetworkBadge": "RÉSEAU DE PODCASTS NARRATIFS ORIGINAUX",
-    "featuredSeries": "Série Maîtresse · Production également de « {{secondary}} »",
+    "season01": "Série Originale",
+    "podcastNetworkBadge": "PODCASTS & MÉDIAS ORIGINAUX",
+    "featuredSeriesLine": "Catalogue Original · Adraj – Drawers · Énergie + · Ga3da Stream · Rubu' Qarn Music (Sharjah)",
+    "podcastSlateTitle": "Catalogue de Podcasts & Médias Originaux",
     "listenSpotify": "Écouter sur Spotify",
     "watchYoutube": "YouTube @drawersofficiel",
     "followInstagram": "Instagram @drawersofficiel",
@@ -142,374 +138,405 @@
     "communityFacebook": "Facebook /drawersofficiel"
   },
   "tunisiaLab": {
-    "eyebrow": "Notre hub de production en Tunisie",
-    "title": "Le Lab Tunisie & Centre d'Ingénierie",
-    "desc": "Notre moteur opérationnel terrain fournissant une production de niveau cinéma, des équipes polyglottes et un arbitrage de coûts optimal pour nos partenaires du Golfe et d'Occident.",
-    "whyTitle": "Pourquoi le Corridor de Production Tunisien ?",
-    "location": "Tunis, Tunisie · Hub de Production Nearshore"
+    "eyebrow": "Tunisie · Le Lab Créatif & d'Ingénierie",
+    "title": "Notre Lab Créatif, Technique & R&D à Tunis",
+    "desc": "La Tunisie n'est pas une simple succursale ; c'est le Lab Créatif, Technique et R&D du groupe, unissant plus de 14 ans d'ingénierie terrain avec Winkom SARL, Magic Box Studios, COM COM Production et Pro Skills Academy.",
+    "whyTitle": "Ingénierie Créative & Exécution Technique de Bout en Bout",
+    "whyDesc": "Des tournages 4K/8K, VFX 2D/3D et régies streaming live aux formations certifiantes, notre Lab de Tunis alimente nos productions aux EAU, en Arabie Saoudite, en Europe et en Afrique du Nord.",
+    "cta": "Collaborer Avec Le Lab"
   },
   "portfolio": {
-    "eyebrow": "Réalisations choisies",
-    "title": "Sommets Souverains, Tournées d'Arènes & Mégastructures",
-    "desc": "Exécution d'expériences mondiales d'envergure avec une précision sans compromis et un impact mesuré dans les domaines souverains, culturels et commerciaux.",
+    "eyebrow": "Expériences Live, Expos & Médias Originaux",
+    "title": "Projets Phares & Calendrier International 2027",
+    "desc": "Festivals culturels majeurs, galas VIP de luxe, expositions internationales, sommets souverains et productions originales à Dubaï, Tunis, Riyad et Sharjah.",
     "filters": {
       "all": "Tous",
-      "events": "Événements & Expo",
-      "studios": "Studios",
+      "events": "Live & Expos",
+      "studios": "Studios & Podcasts",
       "advertising": "Publicité"
     },
-    "verifiedExecution": "Exécution Vérifiée",
-    "viewCase": "Consulter l'Étude",
-    "imagesCount": "{{count}} Images",
-    "modalClose": "Fermer l'Étude de Cas",
-    "clientTrackRecord": "Partenaires Stratégiques et Clients Institutionnels :"
+    "verifiedExecution": "Production Phare",
+    "viewCase": "Voir les Détails",
+    "imagesCount": "{{count}} Images"
   },
   "about": {
-    "eyebrow": "À propos du groupe",
-    "title": "Un Conglomérat Institutionnel au Service de la Culture & du Commerce Mondial.",
-    "leadBold": "COMCOM GROUP INTERNATIONAL (Comcom Group LLC)",
-    "leadRest": "est un conglomérat de holding du Delaware réunissant production médiatique transcontinentale, expériences live d'arène et développement commercial aux États-Unis, aux Émirats Arabes Unis, en Tunisie et en Arabie Saoudite.",
+    "eyebrow": "Le Groupe · Architecture Globale",
+    "title": "Une Holding Transcontinentale Conçue pour l'Échelle, la Gouvernance & l'Impact.",
+    "leadBold": "COMCOM Group LLC (Delaware, USA)",
+    "leadRest": "est la holding mère assurant la gouvernance globale et la conformité entre notre hub commercial aux EAU (ComCom FZC LLC), notre Lab Créatif & Ingénierie en Tunisie (Winkom SARL & Magic Box Studios), notre bureau prévu à Riyad (KSA) et notre bureau de liaison Europe.",
     "pillars": {
       "p1": {
-        "title": "Holding Institutionnelle",
-        "desc": "Juridiction du Delaware avec protection éprouvée de la PI et gouvernance d'entreprise auditée."
+        "title": "Gouvernance Holding US",
+        "desc": "Delaware LLC (Dossier #10321177, EIN 98-1880888) garantissant gouvernance institutionnelle et conformité."
       },
       "p2": {
-        "title": "Tri-Moteur Intégré",
-        "desc": "Unification de la production, de l'événementiel live et de l'échelle commerciale sous contrôle unique."
+        "title": "Intégration Tri-Moteur",
+        "desc": "Moteurs Production, Événementiel et Croissance réunis pour une exécution 100% en interne."
       },
       "p3": {
-        "title": "Exécution Intégrée",
-        "desc": "Exécution directe via nos propres studios de production, plateaux de tournage et équipements événementiels."
+        "title": "Empreinte 5 Hubs",
+        "desc": "Hubs actifs aux USA, EAU et Tunisie, complétés par Riyad (KSA) et le bureau de liaison Europe."
       }
     },
-    "governancePillarsTitle": "Quatre Piliers de Gouvernance d'Entreprise",
-    "jurisdictionsArchitecture": "Architecture des Juridictions Multinationales",
-    "auditedStanding": "Audité & En Règle",
-    "delawareHolding": "Société Holding du Delaware",
+    "globalModelEyebrow": "Entités Juridiques Vérifiées & Empreinte Mondiale",
+    "jurisdictionsArchitecture": "Architecture Globale sur Cinq Hubs Stratégiques",
+    "verifyRegistries": "Vérifier en Data Room",
+    "auditedStanding": "Registres Vérifiés & Conformité Active",
+    "delawareHolding": "Holding Mère · État du Delaware",
     "jurisdiction": "Juridiction",
     "delawareUSA": "Delaware, États-Unis",
-    "fileNumber": "Numéro de Dossier",
+    "fileNumber": "Dossier de Formation",
     "taxId": "Identifiant Fiscal IRS (EIN)",
-    "uaeHub": "Hub Émirats Arabes Unis",
-    "tunisiaHub": "Hub Opérationnel Tunisie",
-    "statutoryDocs": "Documentation Statutaire"
+    "uaeHub": "Hub Commercial EAU",
+    "tunisiaHub": "Lab Tunisie",
+    "expansionHubs": "Croissance & Liaison",
+    "ksaEuropeStatus": "KSA (Prévu) · Europe (En cours)",
+    "statutoryDocs": "Data Room Corporate"
   },
   "contact": {
-    "eyebrow": "Nous contacter",
-    "title": "Contacter Nos Agences",
-    "desc": "Pour discuter de vos solutions créatives, productions audiovisuelles, expositions majeures ou besoins publicitaires, contactez nos bureaux spécialisés ci-dessous.",
+    "eyebrow": "Contact & Portail Investisseurs",
+    "title": "Bureaux Mondiaux & Directions Spécialisées",
+    "desc": "Contactez directement nos bureaux spécialisés pour vos sponsorings, réservations studios & régie live, ou pour vos demandes investisseurs et accès Data Room.",
     "desksTitle": "Bureaux Spécialisés Accrédités",
-    "desksSubtitle": "Points de contact directs à travers les départements du Groupe COMCOM",
+    "desksSubtitle": "Points de contact directs au sein de COMCOM Group International",
     "whatsappDirect": "Ligne Directe WhatsApp",
     "formTitle": "Formulaire de Demande Directe",
-    "formSubtitle": "Transmission confidentielle de cahier des charges au siège du Groupe COMCOM",
+    "formSubtitle": "Transmission confidentielle au siège de COMCOM Group",
     "requiredNotice": "Veuillez remplir tous les champs obligatoires : Nom, E-mail et Téléphone.",
     "invalidEmail": "Veuillez entrer une adresse e-mail valide.",
     "nameLabel": "Nom Complet *",
     "namePlaceholder": "ex. Med Dhia Allagui",
     "companyLabel": "Organisation / Entreprise",
-    "companyPlaceholder": "ex. Ministère de la Culture / Fonds Souverain / Marque",
+    "companyPlaceholder": "ex. Ministère / Fonds Souverain / Marque",
     "emailLabel": "E-mail Professionnel *",
     "emailPlaceholder": "you@example.com",
     "phoneLabel": "Téléphone/WhatsApp (avec indicatif) *",
     "phonePlaceholder": "+33 6 12 34 56 78",
     "deptLabel": "Sélectionner le Département / Division *",
     "briefLabel": "Cahier des Charges / Brief Confidentiel",
-    "briefPlaceholder": "Précisez vos délais, l'envergure estimée, les exigences techniques ou le cadre du partenariat...",
+    "briefPlaceholder": "Précisez vos délais, l'envergure, vos besoins techniques, sponsoring ou demande investisseur...",
     "submitBtn": "Envoyer la Demande au Département",
     "submittingBtn": "Transmission en cours...",
     "successTitle": "Demande Reçue par {{department}}",
-    "successMessage": "Merci, <1>{{name}}</1>. Vos paramètres de projet ont été transmis au directeur de <3>{{department}}</3>. Nous vous recontacterons via <5>{{email}}</5>.",
+    "successMessage": "Merci, <1>{{name}}</1>. Votre dossier a été transmis au directeur de <3>{{department}}</3>. Nous vous recontacterons via <5>{{email}}</5>.",
     "sendDirectWhatsApp": "Envoyer Directement via WhatsApp",
     "submitAnother": "Envoyer une Autre Demande",
     "depts": {
-      "hq": "Siège Général du Groupe",
-      "studios": "COMCOM Studios (Audiovisuel & Cinéma)",
-      "events": "COMCOM Événements & Expositions",
-      "advertising": "COMCOM Publicité & Médias"
+      "hq": "Siège du Groupe & Relations Investisseurs",
+      "studios": "COMCOM Studios & Moteur Production",
+      "events": "COMCOM Expériences Live & Expos",
+      "advertising": "COMCOM Croissance, Publicité & CIA"
     },
     "sendError": "Nous n'avons pas pu envoyer votre demande. Veuillez réessayer ou nous contacter via WhatsApp ci-dessous.",
     "notConfigured": "Le formulaire n'est pas disponible pour le moment. Écrivez-nous par e-mail ou via WhatsApp ci-dessous."
   },
+  "dataRoom": {
+    "eyebrow": "Portail Investisseurs & Institutionnels",
+    "title": "Vérification Corporate & Data Room",
+    "bannerTitle": "Data Room Investisseurs & Institutionnels",
+    "bannerDesc": "Accédez aux actes de formation Delaware, lettre IRS EIN, licence Ajman Media City Free Zone, extrait RNE Tunisie et decks de sponsoring 2026–2027.",
+    "lockRoom": "Verrouiller",
+    "gatedBadge": "Accès Institutionnel Sécurisé",
+    "gatedDesc": "Saisissez votre code d'accès institutionnel pour consulter la documentation vérifiée de nos entités USA, EAU et Tunisie, ou demandez vos identifiants ci-dessous.",
+    "tabEnterCode": "Saisir le Code d'Accès",
+    "tabRequestAccess": "Demander un Accès",
+    "accessCodeLabel": "Code d'Accès Institutionnel",
+    "accessCodePlaceholder": "Entrez le code d'accès",
+    "invalidCode": "Code d'accès invalide. Vérifiez votre code ou utilisez le code de démonstration ci-dessous.",
+    "unlockBtn": "Déverrouiller la Data Room",
+    "demoHintLabel": "Code d'accès démo :",
+    "requestRequired": "Veuillez indiquer votre nom complet et votre e-mail professionnel.",
+    "submitRequestBtn": "Demander les Identifiants Data Room",
+    "requestSentTitle": "Demande d'Accès Enregistrée",
+    "requestSentDesc": "Notre direction Relations Investisseurs a bien reçu votre demande. Pour un traitement prioritaire, contactez notre bureau exécutif sur WhatsApp.",
+    "whatsappExpedite": "Accélérer via WhatsApp",
+    "includedDossiers": "Dossiers Corporate Vérifiés Inclus :",
+    "unlockedTitle": "Accès Vérifié Accordé · Dossier Institutionnel",
+    "verifiedBadge": "5 Dossiers Vérifiés",
+    "downloadPdf": "Télécharger PDF",
+    "requestPdf": "Demander le PDF Officiel",
+    "pdfNotice": "Les copies PDF officielles certifiées et annexes financières sous NDA sont transmises directement par notre bureau conformité à {{email}} ou {{phone}}."
+  },
   "footer": {
-    "eyebrow": "Où nous opérons",
-    "title": "Quatre Juridictions Stratégiques. Une Opération Unifiée.",
-    "mission": "Concevoir, produire, amplifier et développer des médias transformateurs, des sommets expérientiels de renommée mondiale et des projets commerciaux en Amérique du Nord, dans le Golfe et en Afrique du Nord.",
-    "divisionsTitle": "Divisions Opérationnelles",
-    "navigationTitle": "Navigation",
-    "holdingInfoTitle": "Holding du Delaware",
+    "eyebrow": "Présence Mondiale & Architecture Juridique",
+    "title": "Cinq Hubs Stratégiques. Une Puissance Unifiée.",
+    "mission": "Nous Concevons. Nous Produisons. Nous Amplifions. Nous Déployons. Reliant USA, EAU, Tunisie, Arabie Saoudite et Europe en production média, expériences live et ventures.",
+    "divisionsTitle": "8 Divisions Clés",
+    "labelsPodcastsTitle": "Labels & Podcasts Originaux",
     "copyright": "© {{year}} COMCOM GROUP LLC. Tous droits réservés.",
-    "registrationNotice": "Comcom Group LLC est une société holding à responsabilité limitée du Delaware (Dossier n°10321177). Opérant par le biais de filiales accréditées et succursales à Wilmington, Dubaï, Tunis et Riyad.",
-    "backToTop": "Haut de page",
+    "registrationNotice": "COMCOM Group LLC est une société holding du Delaware (Dossier n°10321177, déposée le 4 sept. 2025 · IRS EIN 98-1880888 · 8 The Green, Suite A, Dover, DE 19901, USA). Opérant via ComCom FZC LLC (Licence Ajman Media City n°5643) et Winkom SARL (RNE Tunisie n°1275760R).",
     "divisions": {
-      "d1": "1. Publicité & Motion de Marque",
-      "d2": "2. Événements & Mégastructures d'Expo",
-      "d3": "3. Divertissement & Tournées d'Arène",
-      "d4": "4. Conseil & Affaires Publiques",
-      "d5": "5. Apprentissage & Académies Exécutives",
-      "d6": "6. Tourisme & Propriété de Destination",
-      "d7": "7. Négoce & Logistique d'Équipement",
-      "d8": "8. Communication Stratégique & RP"
+      "d1": "1. COMCOM Advertising",
+      "d2": "2. COMCOM Event & Expo",
+      "d3": "3. COMCOM Entertainment",
+      "d4": "4. COMCOM Consulting",
+      "d5": "5. COMCOM Learning (Skills / Pro Skills)",
+      "d6": "6. COMCOM Tourism",
+      "d7": "7. COMCOM Trading",
+      "d8": "8. COMCOM Communication"
     }
   },
   "projectModal": {
-    "client": "Client :",
+    "client": "Organisateur :",
     "close": "Fermer la fenêtre",
     "prev": "Image précédente",
     "next": "Image suivante",
-    "scopeDelivery": "Périmètre de livraison de l'agence",
-    "deliverables": "Livrables clés & exécution",
-    "deskNote": "Coordination directe disponible via le bureau exécutif de Dubaï.",
+    "scopeDelivery": "Périmètre d'Exécution",
+    "deliverables": "Points Clés & Livrables",
+    "deskNote": "Coordination directe disponible via nos bureaux exécutifs de Dubaï et Tunis.",
     "visitSite": "Visiter le site officiel",
-    "initiateBrief": "Initier le brief"
+    "initiateBrief": "Sponsoriser / Demander"
   },
   "data": {
     "triEngines": {
       "01": {
-        "title": "LE MOTEUR DE PRODUCTION",
-        "subtitle": "Audiovisuel, Cinéma & Télédiffusion",
-        "badge": "Studio Créatif",
-        "description": "Captation qualité cinéma, séries télévisées et documentaires, audio narratif et podcasts originaux.",
+        "title": "Le Moteur de Production",
+        "subtitle": "COMCOM Studios · Magic Box Studios · Winkom Lab",
+        "badge": "Studios & Production",
+        "description": "Production cinéma, broadcast, VFX et audio original de bout en bout grâce à nos studios propriétaires et notre lab d'ingénierie à Tunis.",
         "coreOps": [
-          "Captation multi-caméras cinéma 4K/8K et régies mobiles",
-          "Séries télévisées et documentaires d'envergure internationale",
-          "Spots publicitaires percutants et effets visuels 3D photoréalistes (VFX)",
-          "Podcasts narratifs originaux (Drawers, Énergie +)"
+          "Captation multi-caméras 4K/8K et régie live streaming",
+          "Talk-shows TV, documentaires internationaux et films corporate",
+          "VFX 2D/3D, motion design et photographie professionnelle",
+          "Podcasts originaux (Énergie +, Adraj – Drawers, Ga3da Stream, Rubu' Qarn Music)"
         ]
       },
       "02": {
-        "title": "LE MOTEUR ÉVÉNEMENTIEL",
-        "subtitle": "Expériences Live, Sommets & Expos Mondiales",
-        "badge": "Échelle Arène",
-        "description": "Mégastructures clés en main, sommets bilatéraux et tournées de concerts en stade.",
+        "title": "Le Moteur Événementiel",
+        "subtitle": "Sommets · Salons · Festivals · Galas VIP",
+        "badge": "Expériences Live",
+        "description": "Conception clé en main, scénographie monumentale et exécution terrain pour sommets souverains, pavillons internationaux et festivals culturels.",
         "coreOps": [
-          "Sommets économiques, forums bilatéraux et pavillons d'Exposition Universelle",
-          "Tournées de concerts en stade et festivals de plus de 100 000 participants",
-          "Volumes LED 4K incurvés de plus de 180 m² et éclairages laser de pointe",
-          "Billetterie et paiement 100% sans contact RFID et télémétrie de foule"
+          "Conférences internationales, sommets et salons professionnels clé en main",
+          "Pavillons d'expositions internationales et événements VIP diplomatiques",
+          "Festivals culturels, tournées d'arènes et régie live grande échelle",
+          "Écosystèmes cashless RFID/NFC sur site et gestion des flux"
         ]
       },
       "03": {
-        "title": "LE MOTEUR DE CROISSANCE",
-        "subtitle": "Influence, Édition & Académies de Talents",
-        "badge": "Médias & Talents",
-        "description": "Roster de talents créateurs, édition de magazines numériques et académies certifiées.",
+        "title": "Le Moteur de Croissance",
+        "subtitle": "CIA · Académies · Labels · Édition Numérique",
+        "badge": "Médias & Ventures",
+        "description": "Amplification des marques, créateurs et entreprises via la publicité omnicanale, le management d'influenceurs, nos académies et nos magazines numériques.",
         "coreOps": [
-          "CIA : Roster de talents régionaux et partenariats de marques de premier plan",
-          "+10 millions d'impressions médias sur nos réseaux de diffusion numérique",
-          "4 magazines numériques spécialisés (Start Up, Influencers, Santé, Destinations)",
-          "Académies de formation certifiées à Tunis et à Dubaï"
+          "Marketing digital et publicité omnicanale 360°",
+          "Management d'influenceurs et matchmaking de marques via CIA",
+          "Accélération de startups et formation exécutive / professionnelle",
+          "4 magazines numériques (Influencers, Start Up, Mag Santé, Destinations)"
         ]
       }
     },
     "divisions": {
       "advertising": {
         "code": "01 / PUBLICITÉ",
-        "title": "COMCOM Publicité",
+        "title": "COMCOM Advertising",
         "tagline": "Diffusion 360° Omnicanale & Numérique",
-        "description": "Planification média complète, spots télévisés, affichage urbain et syndication numérique programmatique.",
+        "description": "Planification média complète, spots TV, radio, affichage et syndication numérique programmatique.",
         "services": [
-          "Achat d'espaces média et stratégie omnicanale",
+          "Achat média omnicanal et stratégie de croissance digitale",
           "Spots publicitaires TV et campagnes d'affichage grand format",
-          "SEO programmatique et tunnels de croissance sur les réseaux sociaux"
+          "SEO programmatique, social payant et tunnels créateurs"
         ]
       },
       "event-expo": {
-        "code": "02 / ÉVÉNEMENT & EXPO",
-        "title": "COMCOM Événement & Expo",
-        "tagline": "Sommets Clés en Main & Pavillons Mondiaux",
-        "description": "Conception et réalisation de pavillons d'exposition universelle, sommets ministériels et conventions bilatérales.",
+        "code": "02 / EVENT & EXPO",
+        "title": "COMCOM Event & Expo",
+        "tagline": "Sommets Clés en Main, Salons & Pavillons",
+        "description": "Orchestration de pavillons d'exposition, sommets ministériels, salons professionnels et conventions bilatérales.",
         "services": [
-          "Architecture de pavillons et construction de stands d'exposition",
-          "Conventions bilatérales et centres de presse officiels",
-          "Partenaire de livraison certifié pour l'Exposition Universelle de Dubaï"
+          "Architecture de pavillons internationaux et construction de stands",
+          "Conventions bilatérales, centres de presse et protocole VIP",
+          "Écosystèmes cashless RFID/NFC et savoir-faire Expo Dubaï"
         ]
       },
       "entertainment": {
-        "code": "03 / DIVERTISSEMENT",
-        "title": "COMCOM Divertissement",
-        "tagline": "Concerts en Arène & Méga-Festivals Culturels",
-        "description": "Ingénierie de tournées d'arènes, concerts de rap en stade et grands festivals live.",
+        "code": "03 / ENTERTAINMENT",
+        "title": "COMCOM Entertainment",
+        "tagline": "Festivals Culturels, Concerts & Régie Live",
+        "description": "Ingénierie de tournées d'arènes, festivals de musiques urbaines, dîners de gala VIP et grands spectacles live.",
         "services": [
-          "Gestion de concerts en stade et booking d'artistes internationaux",
-          "Volumes d'écrans LED incurvés 4K de plus de 180 m² et éclairage scénique",
-          "Accueil VIP tapis rouge et diffusion en direct multiplateforme"
+          "Festivals culturels, concerts en stade et booking d'artistes",
+          "Volumes LED 4K incurvés 180m²+, son et régie lumière",
+          "Hospitalité tapis rouge VIP et diffusion live multiplateforme"
         ]
       },
       "consulting": {
-        "code": "04 / CONSEIL",
-        "title": "COMCOM Conseil",
-        "tagline": "Stratégie, Structuration & Levée de Capitaux",
-        "description": "Gouvernance d'entreprise, structuration de holdings transfrontalières et conseil en investissement.",
+        "code": "04 / CONSULTING",
+        "title": "COMCOM Consulting",
+        "tagline": "Stratégie, Structuration & Accélération Startups",
+        "description": "Gouvernance corporate, structuration de holdings transfrontalières, accélération de startups et conseil institutionnel.",
         "services": [
-          "Structuration de holdings multi-juridictionnelles",
-          "Conseil en levée de fonds stratégique et fusions-acquisitions",
-          "Affaires publiques et appels d'offres souverains"
+          "Structuration de holdings et implantations multi-juridictions",
+          "Accélération de startups, levée de fonds et conseil M&A",
+          "Affaires publiques, corridors bilatéraux et appels d'offres souverains"
         ]
       },
       "learning": {
-        "code": "05 / FORMATION",
-        "title": "COMCOM Formation",
-        "tagline": "Académies de Leadership & Production",
-        "description": "Campus certifiés dans les métiers de l'audiovisuel, compétences créateurs et leadership exécutif.",
+        "code": "05 / LEARNING",
+        "title": "COMCOM Learning",
+        "tagline": "Skills Academy & Pro Skills Academy",
+        "description": "Campus de formation exécutive et professionnelle certifiant les métiers de l'audiovisuel, créateurs et dirigeants.",
         "services": [
-          "Diplômes professionnels certifiés de la Pro Skills Academy",
-          "Formations pour cadres et leadership d'entreprise",
-          "Journalisme audiovisuel et maîtrise de la création de contenu"
+          "Formations professionnelles Pro Skills Academy (dénomination RNE réservée)",
+          "Leadership exécutif d'entreprise et media training",
+          "Journalisme audiovisuel, production et maîtrise créateur"
         ]
       },
       "tourism": {
-        "code": "06 / TOURISME",
-        "title": "COMCOM Tourisme",
-        "tagline": "Délégations Souveraines & Voyages d'Exception",
-        "description": "Protocole diplomatique, itinéraires souverains et expériences culturelles VIP sur mesure.",
+        "code": "06 / TOURISM",
+        "title": "COMCOM Tourism",
+        "tagline": "Tourisme International & d'Affaires Sur Mesure",
+        "description": "Protocole diplomatique, délégations exécutives, tourisme d'affaires et hospitalité culturelle haut de gamme.",
         "services": [
-          "Protocole ministériel, transport de luxe et sécurité rapprochée",
-          "Circuits culturels sur mesure dans le Golfe et en Afrique du Nord",
-          "Billetterie VIP pour sommets, concerts et expositions"
+          "Protocole ministériel et exécutif, transport de luxe et sécurité",
+          "Itinéraires culturels sur mesure Golfe, Afrique du Nord et Europe",
+          "Hospitalité VIP pour sommets, expositions et festivals"
         ]
       },
       "trading": {
-        "code": "07 / NÉGOCE",
-        "title": "COMCOM Négoce",
-        "tagline": "Logistique d'Équipement & Commerce Mondial",
-        "description": "Approvisionnement en matériel scénique et audiovisuel de pointe avec dédouanement fluide.",
+        "code": "07 / TRADING",
+        "title": "COMCOM Trading",
+        "tagline": "Équipements Broadcast, Scène & Commerce Mondial",
+        "description": "Approvisionnement en équipements cinéma, broadcast et scène avec logistique internationale et dédouanement.",
         "services": [
-          "Achat et fourniture d'équipements de scène, son et vidéo professionnels",
-          "Dédouanement et fret international sous carnet ATA",
-          "Logistique de produits dérivés pour tournées de concerts"
+          "Fourniture d'équipements studio 4K/8K, scène, son et broadcast",
+          "Dédouanement transfrontalier et fret Carnet ATA",
+          "Distribution commerciale et logistique merchandising festivals"
         ]
       },
       "communication": {
         "code": "08 / COMMUNICATION",
         "title": "COMCOM Communication",
-        "tagline": "Récit de Marque & Relations Publiques",
-        "description": "Positionnement stratégique, liaison presse gouvernementale et défense de réputation.",
+        "tagline": "Films Corporate, Systèmes de Marque & RP",
+        "description": "Récits audiovisuels de marque, films corporate, media coaching exécutif et relations publiques institutionnelles.",
         "services": [
-          "Identité de marque et chartes graphiques d'entreprise",
-          "RP gouvernementales et organisation de conférences de presse",
-          "Media training pour dirigeants et rédaction de discours officiels"
+          "Films corporate, documentaires et identités de marque",
+          "RP gouvernementales, desks médias et conférences de presse",
+          "Media coaching dirigeants, visuels 2D/3D et photographie pro"
         ]
       }
     },
     "portfolio": {
-      "aaic-riyadh": {
-        "title": "Conférence d'Investissement Arabo-Africaine — Riyad",
-        "division": "COMCOM Événement & Expo · Conseil",
-        "location": "Riyad, Arabie Saoudite (2026–2027)",
-        "summary": "Sommet souverain reliant les capitaux du Golfe aux leaders industriels africains et fonds souverains.",
+      "tunisian-nights-dubai": {
+        "title": "Tunisian Nights in Dubai : ريحة لبلاد",
+        "division": "COMCOM Event & Expo · Entertainment",
+        "location": "The Market Island, Dubai Festival City Mall · Lancement 9 Jan 2027 · 30 jours Fév–Mar 2027",
+        "year": "Jan – Mar 2027",
+        "summary": "Une immersion culturelle, gastronomique et musicale tunisienne de 30 jours à The Market Island (Dubai Festival City Mall), inaugurée par une réception de lancement VIP le 9 janvier 2027.",
         "highlights": [
-          "Corridors d'investissement Arabie Saoudite, EAU et Afrique",
-          "Plus de 50 délégations ministérielles et souveraines",
-          "Scénographie de diffusion clés en main et protocole officiel"
-        ],
-        "category": "Sommets Souverains",
-        "client": "Conseil d'Investissement Arabo-Africain",
-        "scope": "Livraison clés en main, protocole diplomatique, diffusion internationale et scénographie",
-        "deliverables": [
-          "Scène principale avec écrans 4K et traduction simultanée",
-          "Salons bilatéraux privés pour ministres et chefs de délégation",
-          "Centre de presse et régie de transmission satellite",
-          "Couverture médiatique dans plus de 30 pays"
+          "Réception de lancement exclusive : 9 janvier 2027",
+          "Expérience culturelle et culinaire de 30 jours : Février–Mars 2027",
+          "Lieu : The Market Island, Dubai Festival City Mall",
+          "Pavillons clés en main, spectacles live et amplification créateurs CIA"
         ]
       },
       "street-food-fest": {
-        "title": "Street & Fast Food Fest (Village Mondial) — Tunis",
-        "division": "COMCOM Événements & Divertissement",
-        "location": "Tunis, Tunisie (Événement Annuel Phare)",
-        "summary": "Le plus grand rassemblement culinaire et culturel d'Afrique du Nord avec pavillons du monde et live shows.",
+        "title": "Street & Fast Food Fest / Global Village Tunisia",
+        "division": "COMCOM Event & Expo · Entertainment",
+        "location": "Corniche des Berges du Lac 2, Tunis · 10–17 Juillet 2027",
+        "year": "10–17 Juillet 2027",
+        "summary": "Le plus grand méga-festival gastronomique et culturel d'Afrique du Nord sur la Corniche des Berges du Lac 2 à Tunis, avec pavillons internationaux, scènes live et paiements cashless RFID/NFC.",
         "highlights": [
-          "+100 000 festivaliers au rendez-vous",
-          "+50 pavillons gastronomiques internationaux et masterclasses",
-          "Le Food Lab et le Passeport Gastronomique International",
-          "Billetterie et paiement 100% sans contact RFID"
-        ],
-        "category": "Méga-Festivals & Expériences Populaires",
-        "client": "COMCOM Événements",
-        "scope": "Production intégrale, aménagement des pavillons, système de paiement sans contact et marketing",
-        "deliverables": [
-          "Village international aménagé avec 50 stands thématiques",
-          "Grande scène musicale avec éclairage et son haute fidélité",
-          "Système de paiement dématérialisé RFID fluide et sécurisé",
-          "Campagne d'influence générant plus de 5M d'impressions"
+          "Dates : 10–17 juillet 2027 · Corniche des Berges du Lac 2, Tunis",
+          "+100 000 festivaliers et +50 pavillons internationaux",
+          "The Food Lab et Passeport Gastronomique International",
+          "Écosystème 100% cashless RFID/NFC billetterie et paiements"
+        ]
+      },
+      "french-touch-dubai": {
+        "title": "French Touch VIP Dinner Party",
+        "division": "COMCOM Entertainment · Tourism",
+        "location": "Palazzo Versace Dubaï · 9 Avril 2027",
+        "year": "9 Avril 2027",
+        "summary": "Un dîner de gala VIP ultra-exclusif célébrant la gastronomie, la mode et la musique live au Palazzo Versace Dubaï, réunissant personnalités, diplomates et marques de luxe.",
+        "highlights": [
+          "Date : 9 avril 2027 · Lieu : Palazzo Versace Dubaï",
+          "Gala VIP sur invitation, tapis rouge médiatique et live shows",
+          "Sponsoring de marques de luxe et hospitalité diplomatique"
+        ]
+      },
+      "pet-carpet-dubai": {
+        "title": "The Pet Carpet – Pets Fashion Week Dubai",
+        "division": "COMCOM Event & Expo · Entertainment",
+        "location": "Dubaï, EAU · 23–30 Octobre 2027",
+        "year": "23–30 Octobre 2027",
+        "summary": "Un spectacle lifestyle international de 8 jours à Dubaï mêlant défilés haute couture pour animaux, pavillons de marques bien-être et divertissement familial.",
+        "highlights": [
+          "Dates : 23–30 octobre 2027 · Dubaï, EAU",
+          "Défilés internationaux, pavillons marques premium et tapis rouge VIP",
+          "Couverture presse omnicanale, influenceurs et captation broadcast"
+        ]
+      },
+      "aaic-riyadh": {
+        "title": "Arab African Investment Conference (AAIC)",
+        "division": "COMCOM Event & Expo · Consulting",
+        "location": "Riyad, Arabie Saoudite",
+        "year": "Initiative Vision 2030 KSA",
+        "summary": "Sommet souverain à Riyad reliant les capitaux du Golfe aux leaders industriels africains, ministères et fonds souverains dans les corridors Vision 2030.",
+        "highlights": [
+          "Corridors d'investissement Arabie Saoudite, EAU et Afrique",
+          "+50 délégations ministérielles, diplomatiques et souveraines",
+          "Scénographie broadcast clé en main, centre presse et protocole"
         ]
       },
       "tunisia-rap-tour": {
-        "title": "Tournée Internationale de Rap Tunisie — Arènes & Stades",
-        "division": "COMCOM Divertissement & Agence CIA",
+        "title": "International Tunisia Rap Tour",
+        "division": "COMCOM Entertainment · Agence CIA",
         "location": "Tunis & Arènes Régionales",
-        "summary": "Tournée d'arènes mettant en lumière l'avant-garde urbaine arabe sur des scènes LED 4K de plus de 180 m².",
+        "year": "Festival & Tournée Urbaine",
+        "summary": "Festival et tournée d'arènes de musiques urbaines mettant en scène l'avant-garde du rap arabe sur des scènes LED 4K incurvées de plus de 180 m².",
         "highlights": [
-          "+3 500 spectateurs par date en stade",
-          "Direction artistique des têtes d'affiche et carré VIP",
-          "Diffusion en direct synchronisée sur plusieurs plateformes"
-        ],
-        "category": "Tournées de Concerts en Stade",
-        "client": "COMCOM Divertissement",
-        "scope": "Production scénique, son et lumière, accueil VIP et promotion",
-        "deliverables": [
-          "Scène monumentale aux normes techniques internationales",
-          "Murs d'écrans LED 4K et réalisation vidéo en direct",
-          "Dispositif de sécurité complet et gestion des flux",
-          "Couverture médiatique exclusive et captation concert"
+          "+3 500 spectateurs par date en stade et arène",
+          "Direction artistique, ingénierie son et hospitalité VIP",
+          "Diffusion live multiplateforme et syndication créateurs"
+        ]
+      },
+      "original-podcasts-media": {
+        "title": "Podcasts Originaux & Réseau Média",
+        "division": "COMCOM Studios · Magic Box Studios",
+        "location": "Tunis · Dubaï · Sharjah",
+        "year": "Séries IP Originales",
+        "summary": "Productions audio-visuelles originales phares : Énergie +, Adraj – Drawers (avec Rola Khayat), Ga3da Stream et la série podcast Rubu' Qarn Music à Sharjah.",
+        "highlights": [
+          "Podcasts vidéo phares Adraj – Drawers (أدراج) et Énergie +",
+          "Format talk-show live Ga3da Stream produit à Magic Box Studios",
+          "Série podcast Rubu' Qarn Music produite à Sharjah, EAU"
         ]
       },
       "dubai-world-expo": {
-        "title": "Exposition Universelle de Dubaï — Pavillons & Sommets",
-        "division": "COMCOM Événement & Expo",
-        "location": "Expo City Dubaï, Émirats Arabes Unis",
-        "summary": "Gestion de pavillons nationaux, programmation culturelle multinationale et conférences ministérielles.",
+        "title": "Dubai World Expo : Pavillons & Conférences",
+        "division": "COMCOM Event & Expo",
+        "location": "Expo City Dubaï, EAU",
+        "year": "Référence Historique",
+        "summary": "Exploitation de pavillons nationaux, programmation culturelle multinationale et conférences ministérielles bilatérales à Dubaï.",
         "highlights": [
-          "Exploitation de pavillons internationaux et protocole VIP",
+          "Gestion de pavillons internationaux et protocole diplomatique VIP",
           "Scènes culturelles en direct et spectacles multinationaux",
-          "Conventions économiques bilatérales de haut niveau"
-        ],
-        "category": "Expositions Universelles & Pavillons Nationaux",
-        "client": "Délégations & Ministères Partenaires",
-        "scope": "Gestion d'exploitation, scénographie, protocole et animation culturelle",
-        "deliverables": [
-          "Accueil quotidien de dizaines de milliers de visiteurs",
-          "Célébration des journées nationales officielles",
-          "Forums économiques et mise en relation d'affaires"
+          "Conventions économiques bilatérales ministérielles"
         ]
       },
       "cultural-narratives": {
-        "title": "Récits Culturels — Série Documentaire Internationale",
+        "title": "Récits Culturels : Série Documentaire Internationale",
         "division": "COMCOM Studios",
-        "location": "MENA & Télédiffusion Mondiale",
-        "summary": "Série documentaire 4K primée explorant le patrimoine, diffusée sur de grands réseaux de télévision internationaux.",
+        "location": "MENA & Diffusion Internationale",
+        "year": "Production Broadcast",
+        "summary": "Série documentaire 4K primée explorant le patrimoine culturel, diffusée sur de grands réseaux télévisés internationaux.",
         "highlights": [
-          "Diffusion télévisée sur des chaînes internationales",
-          "Prises de vue aériennes en 4K et design sonore immersif",
+          "Syndication télévisée sur des chaînes internationales",
+          "Cinématographie aérienne 4K/8K et design sonore immersif",
           "Sous-titrage bilingue et bande originale orchestrale"
-        ],
-        "category": "Production Documentaire & Cinéma",
-        "client": "Réseaux TV & Plateformes de Streaming",
-        "scope": "Scénarisation, tournage, montage, mixage et composition musicale",
-        "deliverables": [
-          "Épisodes documentaires tournés dans des sites historiques d'exception",
-          "Interviews d'historiens et figures culturelles renommées",
-          "Livraison masters de diffusion et matériel promotionnel"
         ]
       },
       "new-horizons": {
-        "title": "« Nouveaux Horizons » — Campagne Tech Multicanale",
-        "division": "COMCOM Publicité & Médias",
-        "location": "Émirats Arabes Unis & Marchés Régionaux",
-        "summary": "Campagne omnicanale primée intégrant filtres de réalité augmentée et collaborations avec des créateurs majeurs.",
+        "title": "« Nouveaux Horizons » : Campagne Tech Multicanale",
+        "division": "COMCOM Advertising & Media",
+        "location": "EAU & Marchés Régionaux",
+        "year": "Campagne 360°",
+        "summary": "Campagne omnicanale primée associant production TVC, filtres de réalité augmentée et activations créateurs CIA.",
         "highlights": [
-          "Filtres de réalité augmentée (AR) interactifs à forte viralité",
-          "+10 millions d'impressions générées par les créateurs",
-          "Campagne TVC 360°, affichage urbain et entonnoirs numériques"
-        ],
-        "category": "Campagnes Publicitaires 360°",
-        "client": "Grands Groupes de Télécoms & Tech",
-        "scope": "Concept créatif, production publicitaire et activation d'influenceurs",
-        "deliverables": [
-          "Spot télévisé et cinéma au rendu cinématographique",
-          "Affichage extérieur sur les axes majeurs à Dubaï et Abu Dhabi",
-          "Filtres AR sociaux atteignant des taux d'engagement records"
+          "Filtres AR interactifs à forte viralité sociale",
+          "+10 000 000 d'impressions médias et créateurs",
+          "TVC omnicanal, affichage et tunnels de conversion digitaux"
         ]
       }
     },
@@ -517,35 +544,35 @@
       "entities": [
         {
           "name": "Winkom SARL",
-          "est": "Fondé en 2012",
-          "cert": "RNE n°1275760R",
-          "badge": "Opérations Terrain",
-          "desc": "Plus de 14 ans de gestion d'opérations en stade, logistique de terrain et événements d'envergure en Afrique du Nord.",
-          "location": "Centre César, Montplaisir, Tunis"
+          "est": "Active depuis le 30 nov. 2012",
+          "cert": "RNE n°1275760R · Capital 10 000 TND",
+          "badge": "Agence Historique",
+          "desc": "Pilier opérationnel historique assurant plus de 14 ans d'ingénierie terrain, de production événementielle et de R&D créative.",
+          "location": "Centre d'affaires César, Rue Jean-Jacques Rousseau, Montplaisir, 1073 Tunis"
         },
         {
           "name": "COM COM Production",
-          "est": "Entité Certifiée",
-          "cert": "Cert. RNE 2025124614718",
+          "est": "Dénomination Réservée",
+          "cert": "Cert. RNE n°2025124614718",
           "badge": "Studio Cinéma & VFX",
-          "desc": "Production de spots publicitaires cinéma, séries documentaires, émissions télévisées et effets visuels 3D.",
-          "location": "Plateaux Magic Box, Tunis"
+          "desc": "Entité audiovisuelle dédiée à la production 4K/8K, talk-shows TV, documentaires, films corporate et VFX 2D/3D.",
+          "location": "Tunis, Tunisie"
         },
         {
           "name": "Pro Skills Academy",
-          "est": "Campus de Formation",
-          "cert": "Cert. RNE 2025124606763",
-          "badge": "Académie Professionnelle",
-          "desc": "Campus professionnel certifiant ingénieurs du son, réalisateurs et techniciens de plateau.",
-          "location": "Campus Montplaisir, Tunis"
+          "est": "Dénomination Réservée",
+          "cert": "Cert. RNE n°2025124606763",
+          "badge": "Académie Pro & Exécutive",
+          "desc": "Campus de formation formant techniciens audiovisuels, réalisateurs broadcast, créateurs et cadres dirigeants.",
+          "location": "Montplaisir, 1073 Tunis"
         },
         {
           "name": "Magic Box Studios",
-          "est": "Infrastructures de Pointe",
-          "cert": "Suites Acoustiques",
+          "est": "Hub de Production",
+          "cert": "4K/8K · Live Streaming · Podcasts",
           "badge": "Complexe de Studios",
-          "desc": "Plateaux de tournage insonorisés, cycloramas fond vert géants et régies de post-production avancées.",
-          "location": "Quartier des Médias, Tunis"
+          "desc": "Hub audiovisuel, live streaming et production de podcasts à Tunis doté de suites acoustiques, régie multi-cam et post-production.",
+          "location": "Tunis, Tunisie"
         }
       ]
     },
@@ -553,79 +580,185 @@
       "labels": {
         "CIA": {
           "name": "Central Influencers Agency (CIA)",
-          "focus": "Management de Créateurs & Partenariats de Marques",
-          "badge": "Roster de Talents",
-          "description": "Connecter les marques mondiales aux créateurs de contenu et célébrités les plus influents du Moyen-Orient et d'Europe."
+          "focus": "Management d'Influenceurs & Matchmaking de Marques",
+          "badge": "Roster Talents",
+          "description": "Connexion des marques mondiales et institutions aux meilleurs créateurs digitaux et ambassadeurs MENA, Golfe et Europe."
         },
         "IIA": {
-          "name": "Influencers International Academy (IIA)",
-          "focus": "Formation & Professionnalisation des Créateurs",
+          "name": "Influencers International Academy",
+          "focus": "Formation & Certification de Créateurs",
           "badge": "Académie Créateurs",
-          "description": "Certification des influenceurs en techniques de production, croissance algorithmique et monétisation."
+          "description": "Certification des créateurs en production audiovisuelle, croissance algorithmique et monétisation de contenu."
         },
         "SUA": {
-          "name": "Start Up Academy (SUA)",
-          "focus": "Incubation d'Entreprises & Levée de Fonds",
-          "badge": "Incubateur de Startups",
-          "description": "Accompagnement des fondateurs régionaux : mentorat pratique, structuration juridique et accès aux investisseurs."
+          "name": "Start Up Academy",
+          "focus": "Formation, Incubation & Scaling Startups",
+          "badge": "Incubateur Startups",
+          "description": "Accompagnement des fondateurs : incubation structurée, mentorat exécutif, structuration juridique et demo days."
         },
         "IMS": {
           "name": "International Medical Services (IMS)",
-          "focus": "Conciergerie Médicale & Santé Transfrontalière",
-          "badge": "Logistique Médicale",
-          "description": "Coordination de voyages médicaux VIP, prise en charge internationale et logistique de congrès médicaux."
+          "focus": "Services Médicaux & Santé Transfrontaliers",
+          "badge": "Services Santé",
+          "description": "Coordination médicale transfrontalière, facilitation patients VIP et logistique de congrès médicaux internationaux."
         },
         "ITS": {
           "name": "International Tourism Services (ITS)",
-          "focus": "Voyages d'Exception & Délégations Souveraines",
-          "badge": "Tourisme Mondial",
-          "description": "Voyages de luxe sur mesure, accueil de délégations diplomatiques et excursions VIP pour sommets."
+          "focus": "Tourisme International & d'Affaires Sur Mesure",
+          "badge": "Tourisme d'Affaires",
+          "description": "Voyages internationaux sur mesure, délégations d'affaires, hospitalité diplomatique et itinéraires culturels exclusifs."
         }
       },
       "magazines": [
         {
-          "category": "Économie des Créateurs & Culture Numérique",
-          "description": "Campagnes de créateurs virales, évolutions des plateformes et culture de marque."
+          "category": "Économie des Créateurs & Culture Digitale",
+          "description": "Campagnes créateurs à fort impact, tendances plateformes et culture d'influence en MENA et Europe."
         },
         {
           "category": "Capital-Risque, Tech & Startups",
-          "description": "Startups à forte croissance, levées de fonds et nouvelles technologies."
+          "description": "Startups en hypercroissance, levées de fonds, programmes d'incubation et playbooks fondateurs."
         },
         {
-          "category": "Technologies Médicales & Santé",
-          "description": "Innovations médicales, avancées cliniques et congrès de bien-être mondiaux."
+          "category": "Innovation Santé & Médecine",
+          "description": "Services médicaux transfrontaliers, avancées cliniques et sommets internationaux de la santé."
         },
         {
-          "category": "Voyages de Luxe & Patrimoine Mondial",
-          "description": "Sites du patrimoine mondial, hôtellerie d'exception et évasions extraordinaires."
+          "category": "Voyages Sur Mesure, Patrimoine & Hôtellerie",
+          "description": "Destinations emblématiques, hôtellerie de luxe, tourisme d'affaires et patrimoine culturel."
         }
-      ]
+      ],
+      "podcasts": {
+        "adraj": {
+          "title": "Adraj – Drawers (أدراج)",
+          "location": "COMCOM Studios · Phare",
+          "format": "Podcast Vidéo Narratif · Animé par Rola Khayat",
+          "description": "Récits intimes explorant les souvenirs gardés secrets, la culture et la résilience humaine."
+        },
+        "energie-plus": {
+          "title": "Énergie +",
+          "location": "Tunis & Dubaï",
+          "format": "Talk-Show Exécutif & Impact",
+          "description": "Conversations autour du leadership, de l'entrepreneuriat, de l'élan créatif et de la performance."
+        },
+        "ga3da-stream": {
+          "title": "Ga3da Stream",
+          "location": "Magic Box Studios · Tunis",
+          "format": "Live Streaming & Talk Culturel",
+          "description": "Émissions en direct sans filtre réunissant créateurs, artistes et culture urbaine digitale."
+        },
+        "rubu-qarn": {
+          "title": "Rubu' Qarn Music Podcast Series",
+          "location": "Sharjah, EAU",
+          "format": "Série Culturelle & Patrimoine Musical",
+          "description": "Série podcast audiovisuelle originale produite à Sharjah célébrant les talents musicaux contemporains et patrimoniaux."
+        }
+      }
+    },
+    "globalEntities": {
+      "usa": {
+        "region": "USA · La Holding",
+        "entity": "COMCOM Group LLC",
+        "role": "Holding mère, gouvernance mondiale et conformité",
+        "registration": "Certificat de formation déposé le 4 sept. 2025 · Dossier n°10321177 · IRS EIN 98-1880888",
+        "address": "8 The Green, Suite A, Dover, DE 19901, USA",
+        "status": "Active · Holding Mère"
+      },
+      "uae": {
+        "region": "EAU · Le Hub Commercial",
+        "entity": "ComCom FZC LLC",
+        "role": "Hub opérationnel et commercial pour le négoce MENA/international, la publicité, l'événementiel et l'éducation",
+        "registration": "Licence n°5643 · Émise le 1er fév. 2026 · Valide jusqu'au 31 janv. 2027",
+        "address": "AMC - Boulevard-B Building, BLB-S5-678, Ajman Media City, EAU (Ajman & Dubaï)",
+        "status": "Licenciée & Active"
+      },
+      "tunisia": {
+        "region": "Tunisie · Le Lab Créatif & Ingénierie",
+        "entity": "Winkom SARL · COM COM Production · Pro Skills Academy · Magic Box Studios",
+        "role": "Lab Créatif, Technique & R&D du Groupe : Studios, Régie Live & Campus Professionnel",
+        "registration": "Winkom SARL (Active depuis le 30 nov. 2012 · RNE #1275760R · Capital 10 000 TND) · Dénominations #2025124614718 & #2025124606763",
+        "address": "Centre d'affaires César, Rue Jean-Jacques Rousseau, Montplaisir, 1073 Tunis",
+        "status": "Lab Créatif & R&D"
+      },
+      "ksa": {
+        "region": "Arabie Saoudite (Riyad) · Frontière de Croissance",
+        "entity": "Bureau COMCOM Arabie Saoudite",
+        "role": "Bureau prévu pour piloter les initiatives Vision 2030 et les sommets régionaux (dont l'AAIC)",
+        "registration": "Initiative phare : Arab African Investment Conference (AAIC)",
+        "address": "Riyad, Royaume d'Arabie Saoudite",
+        "status": "Bureau Prévu"
+      },
+      "europe": {
+        "region": "Europe · Bureau de Liaison",
+        "entity": "COMCOM Liaison Europe",
+        "role": "En cours d'établissement pour les partenariats institutionnels, culturels et de marques en Europe",
+        "registration": "Desk Partenariats Institutionnels & Marques Europe",
+        "address": "Bureau de Liaison Européen (En cours)",
+        "status": "En Cours"
+      }
     },
     "footerHubs": [
       {
-        "title": "Siège Holding · Amérique du Nord",
-        "entity": "Comcom Group LLC",
-        "address": "8 The Green, Ste A, Dover, Delaware 19901, USA",
-        "registration": "Dossier Delaware n°10321177 · IRS EIN 98-1880888"
+        "title": "USA · La Holding",
+        "entity": "COMCOM Group LLC",
+        "address": "8 The Green, Suite A, Dover, DE 19901, USA",
+        "registration": "Delaware n°10321177 (4 sept. 2025) · IRS EIN 98-1880888"
       },
       {
-        "title": "Hub Commercial Régional · Golfe (GCC)",
+        "title": "EAU · Hub Commercial",
         "entity": "ComCom FZC LLC",
-        "address": "AMC Boulevard-B, Ajman Media City / Dubaï, EAU",
-        "registration": "Licence Commerciale n°5643"
+        "address": "AMC - Boulevard-B Building, BLB-S5-678, Ajman Media City, EAU (Ajman & Dubaï)",
+        "registration": "Licence n°5643 · 1er fév. 2026 – 31 janv. 2027"
       },
       {
-        "title": "Lab de Production & Ingénierie · Afrique du Nord",
-        "entity": "Winkom SARL / COM COM Production",
-        "address": "Centre César, Rue Jean-Jacques Rousseau, Montplaisir, Tunis",
-        "registration": "RNE n°1275760R · Plus de 14 ans d'opérations"
+        "title": "Tunisie · Lab Créatif & Ingénierie",
+        "entity": "Winkom SARL · Magic Box · COM COM Prod · Pro Skills",
+        "address": "Centre d'affaires César, Rue Jean-Jacques Rousseau, Montplaisir, 1073 Tunis",
+        "registration": "RNE n°1275760R (Depuis 30 nov. 2012 · 10 000 TND) · Certs #2025124614718 / #2025124606763"
       },
       {
-        "title": "Bureau d'Expansion · Vision 2030 Arabie Saoudite",
-        "entity": "Bureau Régional COMCOM Arabie Saoudite",
-        "address": "King Fahd Road, Riyad, Royaume d'Arabie Saoudite",
-        "registration": "Sommet Phare : AAIC Riyad"
+        "title": "KSA (Riyad) · Frontière Croissance",
+        "entity": "Desk COMCOM Vision 2030",
+        "address": "Riyad, Royaume d'Arabie Saoudite (Bureau Prévu)",
+        "registration": "Pilotage Vision 2030 & Sommets Régionaux (AAIC)"
+      },
+      {
+        "title": "Europe · Bureau de Liaison",
+        "entity": "COMCOM Liaison Europe",
+        "address": "Partenariats Institutionnels & Marques Européennes",
+        "registration": "Statut : En cours d'établissement"
       }
-    ]
+    ],
+    "dataRoom": {
+      "delaware-cof": {
+        "title": "Certificat de Formation du Delaware",
+        "issued": "Déposé le 4 septembre 2025",
+        "jurisdiction": "État du Delaware, USA · 8 The Green, Suite A, Dover, DE 19901",
+        "status": "Vérifié · En Règle"
+      },
+      "irs-ein": {
+        "title": "Lettre d'Attribution IRS EIN",
+        "issued": "Confirmation IRS au dossier",
+        "jurisdiction": "Department of the Treasury, Internal Revenue Service, USA",
+        "status": "Vérifié & Conforme"
+      },
+      "ajman-license": {
+        "title": "Licence Commerciale Ajman Media City FZC",
+        "issued": "Émise le 1er fév. 2026 · Valide jusqu'au 31 janv. 2027",
+        "jurisdiction": "AMC - Boulevard-B Building, BLB-S5-678, Ajman Media City, EAU",
+        "status": "Licence Active"
+      },
+      "tunisia-rne": {
+        "title": "Extrait RNE Tunisie & Dénominations Réservées",
+        "issued": "Active depuis le 30 nov. 2012 · Capital 10 000 TND",
+        "jurisdiction": "Montplaisir, 1073 Tunis · Registre National des Entreprises (RNE)",
+        "status": "Vérifié & Opérationnel"
+      },
+      "sponsorship-decks": {
+        "title": "Decks de Sponsoring & Projets Phares 2026–2027",
+        "issued": "Édition 2026–2027 à jour",
+        "jurisdiction": "Tunisian Nights Dubaï · French Touch · Global Village Tunis · Pet Carpet · AAIC Riyad",
+        "status": "Édition Investisseurs & Sponsors"
+      }
+    }
   }
 }

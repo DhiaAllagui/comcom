@@ -2,15 +2,16 @@
   "navbar": {
     "brandName": "COMCOM GROUP",
     "brandBadge": "International",
-    "brandSubtitle": "Delaware Holding · Global Operations",
+    "brandSubtitle": "Delaware Holding · Creative & Impact Powerhouse",
     "links": {
-      "theHolding": "The Holding",
-      "triEngine": "Tri-Engine",
-      "divisions": "8 Divisions",
-      "labelsMedia": "Labels & Media",
-      "tunisiaLab": "Tunisia Lab",
-      "flagship": "Flagship 2026–27"
+      "theGroup": "The Group",
+      "studiosProduction": "Studios & Production",
+      "liveExperiences": "Live Experiences & Expos",
+      "mediaVentures": "Media, Influence & Ventures",
+      "contactPortal": "Contact & Investor Portal"
     },
+    "dataRoom": "Data Room",
+    "dataRoomFull": "Access Investor Data Room",
     "whatsapp": "WhatsApp",
     "whatsappFull": "WhatsApp Production Desk",
     "whatsappAria": "Direct WhatsApp",
@@ -18,123 +19,118 @@
     "navigation": "Navigation",
     "openMenu": "Open Menu",
     "closeMenu": "Close Menu",
-    "legalLine": "COMCOM GROUP LLC · Delaware #10321177"
+    "legalLine": "COMCOM GROUP LLC · Delaware #10321177 · EIN 98-1880888"
   },
   "hero": {
-    "quickJump": "How we work",
+    "quickJump": "Explore Our Engines",
+    "eyebrow": "GLOBAL MEDIA, LIVE EXPERIENCES & ENTERTAINMENT GROUP",
     "title": {
-      "prefix": "We produce",
-      "line2": "for brands, institutions",
-      "line3": "and governments.",
-      "rotating": [
-        "films.",
-        "live events.",
-        "campaigns.",
-        "broadcasts.",
-        "summits.",
-        "podcasts.",
-        "expos."
-      ]
+      "line1": "Architects of Experiences.",
+      "line2": "Content Creators.",
+      "line3": "Impact Accelerators."
     },
-    "subheadline": "COMCOM Group is an international media and live-events company. We handle the full job in-house — from the first idea to cameras, stage, crew and broadcast — across the USA, UAE, Tunisia and Saudi Arabia.",
-    "ctaPrimary": "See what we do",
-    "ctaSecondary": "Start a project",
-    "partnerTrackRecord": "Worked with:",
+    "corePrinciple": "We Conceive. We Produce. We Amplify. We Scale.",
+    "subheadline": "A transcontinental holding bridging the United States, the United Arab Emirates, Tunisia, and Saudi Arabia to conceive, produce, amplify, and scale transformative media, live events, and commercial ventures.",
+    "ctaPrimary": "Explore Our Engines",
+    "ctaSecondary": "Access Investor Data Room",
+    "partnerTrackRecord": "Flagship stages & institutions:",
     "stats": {
       "attendees": {
-        "label": "People reached at our events",
-        "detail": "Across summits, expos and live tours to date"
+        "label": "Attendees & Festival-goers Mobilized",
+        "detail": "Across summits, expos, festivals & arena tours"
       },
       "audience": {
-        "label": "Digital audience",
-        "detail": "Views and impressions across our media channels"
+        "label": "Multi-Platform Digital Reach & Interactions",
+        "detail": "Views, impressions & creator syndication"
       },
       "presence": {
-        "label": "Countries",
-        "detail": "USA, UAE, Tunisia and Saudi Arabia"
+        "valueSuffix": "Operational Hubs",
+        "label": "Transcontinental Footprint",
+        "detail": "USA, UAE, Tunisia, KSA (+ Europe Liaison in progress)"
       },
       "inHouse": {
-        "label": "Production",
-        "detail": "Concept, crew, staging and broadcast under one roof"
+        "valueSuffix": "In-House",
+        "label": "End-to-End Execution",
+        "detail": "Concept → Studios → Live Regie"
       }
     },
     "ticker": [
-      "Registered in Delaware, USA",
-      "Licensed in Ajman Media City, UAE",
-      "Studios in Tunis, Tunisia",
-      "Riyadh desk, Saudi Arabia",
-      "8 operating divisions",
-      "500K+ people reached at our events",
-      "10M+ digital audience",
-      "Arab African Investment Conference — Riyadh",
-      "Original podcasts: Drawers (أدراج) & Énergie +"
-    ],
-    "eyebrow": "Media production · Live events · Brand growth",
-    "brandStatement": "Architects of Momentum"
+      "COMCOM Group LLC · Delaware File #10321177",
+      "IRS EIN 98-1880888",
+      "ComCom FZC LLC · Ajman Media City License #5643",
+      "Winkom SARL · Tunis Creative & Engineering Lab (RNE #1275760R)",
+      "+500,000 Attendees & Festival-goers Mobilized",
+      "+10,000,000 Multi-Platform Digital Reach",
+      "Tunisian Nights in Dubai · Jan–Mar 2027",
+      "French Touch VIP Dinner · Palazzo Versace Dubai · Apr 9, 2027",
+      "Global Village Tunisia · Tunis · Jul 10–17, 2027",
+      "The Pet Carpet Dubai · Oct 23–30, 2027",
+      "Arab African Investment Conference (AAIC) · Riyadh",
+      "Original Podcasts: Adraj – Drawers · Énergie + · Ga3da Stream · Rubu' Qarn Music"
+    ]
   },
   "audience": {
-    "eyebrow": "Who we work with",
-    "title": "Work with COMCOM Group",
-    "desc": "Pick the description that fits you best and we will point you to the right team.",
+    "eyebrow": "Audience Routing",
+    "title": "Three Pathways Into COMCOM Group",
+    "desc": "Select the mandate that matches your organization to connect directly with our production, live event, or holding teams.",
     "paths": {
       "brands": {
-        "title": "For Brands & Governments",
-        "badge": "Brands & government",
-        "desc": "Sovereign summits, world expo pavilions, and multi-territory digital amplification.",
-        "cta": "Plan an event or campaign"
+        "title": "Brands & Institutions",
+        "badge": "Sponsorships & Campaigns",
+        "desc": "Sponsorships, Expo Pavilions, and multi-territory Influence Campaigns engineered for measurable impact.",
+        "cta": "Explore Sponsorships & Campaigns"
       },
       "promoters": {
-        "title": "For Promoters & Broadcasters",
-        "badge": "Technical production",
-        "desc": "Broadcast OB vans, 180m²+ curved LED volumes, stadium acoustics, and turnkey logistics.",
-        "cta": "Request production support"
+        "title": "Promoters & Broadcasters",
+        "badge": "Studios & Live Regie",
+        "desc": "Turnkey Production, 4K/8K Studios, Cultural Festivals & Live Regie delivered end-to-end in-house.",
+        "cta": "Book Studios & Live Regie"
       },
       "investors": {
-        "title": "For Institutional Partners",
-        "badge": "Partnerships",
-        "desc": "Delaware holding governance, multi-market compliance, and audited cultural assets.",
-        "cta": "Talk to our team"
+        "title": "Investors & Sovereign Partners",
+        "badge": "Governance & Data Room",
+        "desc": "US Holding Governance (Delaware #10321177), multi-jurisdictional Compliance & gated Corporate Data Room.",
+        "cta": "Access Investor Data Room"
       }
     }
   },
   "services": {
-    "engineEyebrow": "What we do",
-    "engineTitle": "Three sides of the business",
-    "engineDesc": "Our work splits into three parts. We make films and shows, we run live events, and we grow audiences for the brands we work with. We call these our three engines, and most projects use more than one.",
-    "capabilities": "Capabilities:",
-    "infrastructure": "Tri-Engine Infrastructure",
-    "deployEngine": "See this work",
-    "divisionsEyebrow": "How we are organised",
-    "divisionsTitle": "8 Specialized Operating Divisions",
-    "divisionsDesc": "Autonomous specialized entities operating under unified Delaware holding governance, executing across creative, technical, live, and commercial disciplines.",
-    "exploreDivision": "See this division",
-    "allDivisions": "All Divisions",
+    "engineEyebrow": "The Tri-Engine Model",
+    "engineTitle": "Studios, Live Experiences & Growth Engines",
+    "engineDesc": "Every mandate is powered by three integrated operational engines, combining our in-house studios, turnkey live regie, and omni-channel amplification under unified holding governance.",
+    "capabilities": "Core Capabilities:",
+    "viewEngineDivisions": "Filter divisions ↓",
+    "deployEngine": "Initiate Brief",
+    "divisionsEyebrow": "8 Core Operating Divisions",
+    "divisionsTitle": "Organized Across Our Three Engines",
+    "divisionsDesc": "All eight specialized COMCOM divisions remain directly accessible and coordinated inside our Tri-Engine architecture.",
+    "allDivisions": "All 8 Divisions",
+    "engineFilters": {
+      "production": "01 · Production Engine",
+      "event": "02 · Event Engine",
+      "growth": "03 · Growth Engine"
+    },
     "engineNumber": "Engine {{num}}",
-    "corePillarsLabel": "8 Core Pillars"
+    "engineShort": "Engine {{num}}",
+    "corePillarsLabel": "8 Core Divisions"
   },
   "ventures": {
-    "eyebrow": "Our own ventures",
-    "title": "Flagship Ventures & Cultural Media",
-    "desc": "Original media IP, high-retention digital magazines, talent management, and award-winning cultural productions.",
-    "podcastBadge": "Original Flagship Video Podcast",
-    "podcastQuote": "Inside every one of us are things we've kept close — things we couldn't let go of, and words we never found the courage to speak. We left them tucked away in drawers.",
-    "podcastHost": "Hosted by Ghada Chouiref",
-    "listenWatch": "Listen & Watch on Official Platforms:",
-    "spotify": "Spotify Podcast",
-    "youtube": "YouTube Channel",
-    "instagram": "Instagram",
-    "tiktok": "TikTok",
-    "facebook": "Facebook",
-    "magazinesTitle": "Digital Publishing Verticals",
-    "labelsTitle": "Proprietary Creative Labels",
+    "eyebrow": "Media, Influence & Ventures",
+    "title": "5 Proprietary Labels & Specialized Platforms",
+    "desc": "Creator representation, certified academies, startup incubation, cross-border medical facilitation, and bespoke international business tourism.",
+    "mediaEyebrow": "Digital Publishing & Original Audio",
+    "magazinesTitle": "4 Digital Magazines & Original Podcasts",
+    "mediaDesc": "Owned editorial platforms and original video-podcast formats engineered to inform, entertain, and amplify our global ecosystem.",
+    "podcastQuote": "Inside every one of us are things we've kept close: things we couldn't let go of, and words we never found the courage to speak. We left them tucked away in drawers.",
+    "hostedBy": "by {{host}}",
     "inquire": "Inquire",
-    "proprietaryIp": "Proprietary IP",
-    "digitalIssue": "Digital Issue",
-    "mediaEyebrow": "Digital media",
+    "proprietaryIp": "Proprietary Label",
+    "digitalIssue": "Digital Magazine",
     "officialArtwork": "OFFICIAL SHOW ARTWORK",
-    "season01": "Season 01",
-    "podcastNetworkBadge": "ORIGINAL NARRATIVE PODCAST NETWORK",
-    "featuredSeries": "Featured Master Series · Also producing \"{{secondary}}\"",
+    "season01": "Original Series",
+    "podcastNetworkBadge": "ORIGINAL PODCASTS & MEDIA",
+    "featuredSeriesLine": "Flagship Slate · Adraj – Drawers · Énergie + · Ga3da Stream · Rubu' Qarn Music (Sharjah)",
+    "podcastSlateTitle": "Original Podcasts & Media Slate",
     "listenSpotify": "Listen on Spotify",
     "watchYoutube": "YouTube @drawersofficiel",
     "followInstagram": "Instagram @drawersofficiel",
@@ -142,65 +138,67 @@
     "communityFacebook": "Facebook /drawersofficiel"
   },
   "tunisiaLab": {
-    "eyebrow": "Our Tunisia production hub",
-    "title": "The Tunisia Lab & Engineering Hub",
-    "desc": "Our primary operational field engine delivering cinema-grade production, multilingual crews, and high-margin cost arbitrage for GCC and Western partners.",
-    "whyTitle": "Why the Tunisia Production Corridor?",
-    "location": "Tunis, Tunisia · Nearshore Production Hub"
+    "eyebrow": "Tunisia · The Creative & Engineering Lab",
+    "title": "Our Creative, Technical & R&D Lab in Tunis",
+    "desc": "Tunisia is not a small branch; it is the group's Creative, Technical & R&D Lab, uniting 14+ years of Winkom SARL field engineering with Magic Box Studios, COM COM Production, and Pro Skills Academy.",
+    "whyTitle": "End-to-End Creative Engineering & Technical Execution",
+    "whyDesc": "From 4K/8K studio shoots, 2D/3D VFX, and live streaming regie to accredited vocational training, our Tunis Lab powers productions across the UAE, KSA, Europe, and North Africa.",
+    "cta": "Collaborate With The Lab"
   },
   "portfolio": {
-    "eyebrow": "Selected work",
-    "title": "Sovereign Summits, Arena Tours & Megastructures",
-    "desc": "Executing high-stakes global experiences with uncompromised precision and audited impact across sovereign, cultural, and commercial domains.",
+    "eyebrow": "Live Experiences, Expos & Original Media",
+    "title": "Flagship Projects & 2027 Global Calendar",
+    "desc": "Transformative cultural festivals, luxury VIP galas, international expos, sovereign summits, and original broadcast productions across Dubai, Tunis, Riyadh, and Sharjah.",
     "filters": {
-      "all": "All",
-      "events": "Events & Expo",
-      "studios": "Studios",
+      "all": "All Flagships",
+      "events": "Live & Expos",
+      "studios": "Studios & Podcasts",
       "advertising": "Advertising"
     },
-    "verifiedExecution": "Verified Execution",
-    "viewCase": "View Case",
-    "imagesCount": "{{count}} Images",
-    "modalClose": "Close Case Study",
-    "clientTrackRecord": "Proven Client & Strategic Partner Track Record:"
+    "verifiedExecution": "Flagship Production",
+    "viewCase": "View Details",
+    "imagesCount": "{{count}} Images"
   },
   "about": {
-    "eyebrow": "About the group",
-    "title": "An Institutional Conglomerate Powering Global Culture & Commerce.",
-    "leadBold": "COMCOM GROUP INTERNATIONAL (Comcom Group LLC)",
-    "leadRest": "is a Delaware holding conglomerate uniting transcontinental media production, arena live experiences, and commercial venture growth across the USA, UAE, Tunisia, and Saudi Arabia.",
+    "eyebrow": "The Group · Global Architecture",
+    "title": "A Transcontinental Holding Built for Scale, Governance & Impact.",
+    "leadBold": "COMCOM Group LLC (Delaware, USA)",
+    "leadRest": "is the parent holding orchestrating global governance, IP stewardship, and compliance across our UAE commercial hub (ComCom FZC LLC), our Tunisia Creative & Engineering Lab (Winkom SARL & Magic Box Studios), our planned KSA Riyadh office, and our Europe Liaison Office.",
     "pillars": {
       "p1": {
-        "title": "Institutional Holding",
-        "desc": "Delaware jurisdiction with institutional IP protection and audited corporate governance."
+        "title": "US Holding Governance",
+        "desc": "Delaware LLC (File #10321177, EIN 98-1880888) providing institutional governance and compliance."
       },
       "p2": {
-        "title": "Integrated Tri-Engine",
-        "desc": "Unifying production, live events, and commercial scale under single holding control."
+        "title": "Tri-Engine Integration",
+        "desc": "Production, Live Events, and Growth Engines unified for 100% in-house end-to-end delivery."
       },
       "p3": {
-        "title": "In-House Execution",
-        "desc": "Direct execution via proprietary production suites, soundstages, and event rigs."
+        "title": "5-Hub Footprint",
+        "desc": "Active hubs in USA, UAE, and Tunisia, expanding with KSA (Riyadh) and Europe Liaison."
       }
     },
-    "governancePillarsTitle": "Four Pillars of Corporate Governance",
-    "jurisdictionsArchitecture": "Multinational Jurisdictions Architecture",
-    "auditedStanding": "Audited & Good Standing",
-    "delawareHolding": "Delaware Holding Company",
+    "globalModelEyebrow": "Verified Legal Entities & Global Footprint",
+    "jurisdictionsArchitecture": "Global Architecture Across Five Strategic Hubs",
+    "verifyRegistries": "Verify in Data Room",
+    "auditedStanding": "Verified Registries & Good Standing",
+    "delawareHolding": "Parent Holding · State of Delaware",
     "jurisdiction": "Jurisdiction",
     "delawareUSA": "Delaware, USA",
-    "fileNumber": "File Number",
-    "taxId": "IRS Tax EIN",
-    "uaeHub": "UAE Hub",
-    "tunisiaHub": "Tunisia Hub",
-    "statutoryDocs": "Statutory Documentation"
+    "fileNumber": "Formation File #",
+    "taxId": "IRS Tax ID (EIN)",
+    "uaeHub": "UAE Commercial Hub",
+    "tunisiaHub": "Tunisia Lab",
+    "expansionHubs": "Growth & Liaison",
+    "ksaEuropeStatus": "KSA (Planned) · Europe (In Progress)",
+    "statutoryDocs": "Corporate Data Room"
   },
   "contact": {
-    "eyebrow": "Get in touch",
-    "title": "Connect with Our Agencies",
-    "desc": "To discuss your creative solutions, audiovisual productions, large-scale exhibitions, or advertising needs, please contact our specialized desks below.",
+    "eyebrow": "Contact & Investor Portal",
+    "title": "Global Offices & Executive Desks",
+    "desc": "Connect directly with our specialized desks for brand sponsorships, studio & live regie bookings, or institutional investment and Data Room verification.",
     "desksTitle": "Accredited Division Desks",
-    "desksSubtitle": "Direct contact points across COMCOM Group departments",
+    "desksSubtitle": "Direct contact points across COMCOM Group International",
     "whatsappDirect": "Direct WhatsApp Line",
     "formTitle": "Direct Department Inquiry Form",
     "formSubtitle": "Confidential brief submission to COMCOM Group headquarters",
@@ -209,14 +207,14 @@
     "nameLabel": "Your Full Name *",
     "namePlaceholder": "e.g. Med Dhia Allagui",
     "companyLabel": "Organization / Company",
-    "companyPlaceholder": "e.g. Ministry of Culture / Sovereign Fund / Brand",
+    "companyPlaceholder": "e.g. Ministry / Sovereign Fund / Brand",
     "emailLabel": "Corporate Email *",
     "emailPlaceholder": "you@example.com",
     "phoneLabel": "Phone/WhatsApp (with country code) *",
     "phonePlaceholder": "+971 50 123 4567",
     "deptLabel": "Select Department / Division *",
     "briefLabel": "Project Scope / Confidential Brief",
-    "briefPlaceholder": "Outline your timeline, estimated scale, technical requirements, or partnership scope...",
+    "briefPlaceholder": "Outline your timeline, estimated scale, technical requirements, sponsorship interest, or investor inquiry...",
     "submitBtn": "Dispatch Inquiry to Division",
     "submittingBtn": "Transmitting Parameters...",
     "successTitle": "Inquiry Received by {{department}}",
@@ -224,44 +222,69 @@
     "sendDirectWhatsApp": "Send Direct via WhatsApp",
     "submitAnother": "Submit Another Inquiry",
     "depts": {
-      "hq": "Group Headquarters",
-      "studios": "COMCOM Studios (Audiovisual)",
-      "events": "COMCOM Events & Expo",
-      "advertising": "COMCOM Advertising & Media"
+      "hq": "Group Headquarters & Investor Relations",
+      "studios": "COMCOM Studios & Production Engine",
+      "events": "COMCOM Live Experiences & Expos",
+      "advertising": "COMCOM Growth, Advertising & CIA"
     },
     "sendError": "We couldn't send your enquiry just now. Please try again, or reach us on WhatsApp below.",
     "notConfigured": "The enquiry form isn't available right now. Please email us or use WhatsApp below."
   },
+  "dataRoom": {
+    "eyebrow": "Investor & Institutional Portal",
+    "title": "Corporate Verification & Data Room",
+    "bannerTitle": "Investor & Institutional Data Room",
+    "bannerDesc": "Access verified US Holding formation filings, IRS EIN confirmation, Ajman Media City Free Zone license, Tunisia RNE extracts, and 2026–2027 flagship sponsorship decks.",
+    "lockRoom": "Lock Session",
+    "gatedBadge": "Gated Institutional Access",
+    "gatedDesc": "Enter your institutional access code to inspect verified corporate documentation across our USA, UAE, and Tunisia entities, or request credentials below.",
+    "tabEnterCode": "Enter Access Code",
+    "tabRequestAccess": "Request Access",
+    "accessCodeLabel": "Institutional Access Code",
+    "accessCodePlaceholder": "Enter access code",
+    "invalidCode": "Invalid access code. Please verify your code or use the institutional demo code below.",
+    "unlockBtn": "Unlock Investor Data Room",
+    "demoHintLabel": "Demo access code for review:",
+    "requestRequired": "Please enter your full name and corporate email.",
+    "submitRequestBtn": "Request Data Room Credentials",
+    "requestSentTitle": "Access Request Logged",
+    "requestSentDesc": "Our Investor Relations desk has received your request. For immediate credential delivery, connect with our executive desk via WhatsApp.",
+    "whatsappExpedite": "Expedite via WhatsApp",
+    "includedDossiers": "Verified Corporate Dossiers Inside:",
+    "unlockedTitle": "Verified Access Granted · Institutional Dossier",
+    "verifiedBadge": "5 Dossiers Verified",
+    "downloadPdf": "Download PDF",
+    "requestPdf": "Request Official PDF",
+    "pdfNotice": "Official stamped PDF copies and NDA-gated financial annexes are dispatched directly by our compliance desk at {{email}} or {{phone}}."
+  },
   "footer": {
-    "eyebrow": "Where we operate",
-    "title": "Four Strategic Jurisdictions. One Unified Operation.",
-    "mission": "Conceiving, producing, amplifying, and scaling transformative media, world-class experiential summits, and commercial ventures across North America, the GCC, and North Africa.",
-    "divisionsTitle": "Operating Divisions",
-    "navigationTitle": "Navigation",
-    "holdingInfoTitle": "Delaware Holding",
+    "eyebrow": "Global Presence & Legal Architecture",
+    "title": "Five Strategic Hubs. One Unified Powerhouse.",
+    "mission": "We Conceive. We Produce. We Amplify. We Scale. Bridging the USA, UAE, Tunisia, Saudi Arabia, and Europe across media production, live experiences, and commercial ventures.",
+    "divisionsTitle": "8 Core Divisions",
+    "labelsPodcastsTitle": "Labels & Original Podcasts",
     "copyright": "© {{year}} COMCOM GROUP LLC. All rights reserved.",
-    "registrationNotice": "Comcom Group LLC is a Delaware limited liability holding company (File #10321177). Operating through accredited subsidiaries and branch offices in Wilmington, Dubai, Tunis, and Riyadh.",
-    "backToTop": "Back to Top",
+    "registrationNotice": "COMCOM Group LLC is a Delaware limited liability holding company (File #10321177, filed Sept 4, 2025 · IRS EIN 98-1880888 · 8 The Green, Suite A, Dover, DE 19901, USA). Operating commercially via ComCom FZC LLC (Ajman Media City License #5643) and Winkom SARL (Tunisia RNE #1275760R).",
     "divisions": {
-      "d1": "1. Advertising & Brand Motion",
-      "d2": "2. Event & Expo Megastructures",
-      "d3": "3. Entertainment & Concert Tours",
-      "d4": "4. Consulting & Public Affairs",
-      "d5": "5. Executive Learning & Academies",
-      "d6": "6. Tourism & Destination IP",
-      "d7": "7. Trading & Merchandising",
-      "d8": "8. Strategic Communications & PR"
+      "d1": "1. COMCOM Advertising",
+      "d2": "2. COMCOM Event & Expo",
+      "d3": "3. COMCOM Entertainment",
+      "d4": "4. COMCOM Consulting",
+      "d5": "5. COMCOM Learning (Skills / Pro Skills)",
+      "d6": "6. COMCOM Tourism",
+      "d7": "7. COMCOM Trading",
+      "d8": "8. COMCOM Communication"
     }
   },
   "projectModal": {
-    "client": "Client:",
+    "client": "Organizer:",
     "close": "Close modal",
     "prev": "Previous image",
     "next": "Next image",
-    "scopeDelivery": "Scope of Agency Delivery",
-    "deliverables": "Key Deliverables & Execution",
-    "deskNote": "Direct coordination available via Dubai Executive Desk.",
+    "scopeDelivery": "Scope of Execution",
+    "deliverables": "Key Highlights & Execution",
+    "deskNote": "Direct coordination available via our UAE & Tunis Executive Desks.",
     "visitSite": "Visit Official Website",
-    "initiateBrief": "Initiate Brief"
+    "initiateBrief": "Sponsor / Inquire"
   }
 }
