@@ -1,10 +1,14 @@
-import React, { useRef, useEffect, useState } from 'react';
+import React, { useEffect, useState, Suspense, lazy } from 'react';
 import { useTranslation } from 'react-i18next';
 import { quickStats, clientLogos, achievementTicker } from '../data/agencyData';
 import { ArrowRight, Lock } from 'lucide-react';
 import { useReveal, useCountUp } from '../hooks/useReveal';
 import KineticHeadline from './KineticHeadline';
-import bgv from '../images/bgv.mp4';
+import comcomLogo from '../images/comcomadjutlogo.png';
+
+// Code-split: three.js + @react-three/fiber pull in ~900kb, so the shader
+// gradient loads as its own chunk instead of blocking the main bundle.
+const HeroShaderGradient = lazy(() => import('./HeroShaderGradient'));
 
 function StatItem({ stat }) {
   const { t } = useTranslation();
@@ -37,7 +41,6 @@ function StatItem({ stat }) {
 
 export default function Hero({ onOpenDataRoom }) {
   const { t } = useTranslation();
-  const videoRef = useRef(null);
   const [reduceMotion, setReduceMotion] = useState(false);
 
   useEffect(() => {
@@ -48,41 +51,25 @@ export default function Hero({ onOpenDataRoom }) {
     return () => mq.removeEventListener('change', handler);
   }, []);
 
-  useEffect(() => {
-    const video = videoRef.current;
-    if (!video) return;
-    if (reduceMotion) {
-      video.pause();
-    } else {
-      video.play().catch(() => {});
-    }
-  }, [reduceMotion]);
-
   const rawTicker = t('hero.ticker', { returnObjects: true });
   const tickerItems = Array.isArray(rawTicker) ? rawTicker : achievementTicker;
 
   return (
     <section id="holding" className="relative min-h-[100vh] flex flex-col justify-center pt-32 pb-0 overflow-hidden bg-void">
 
-      {/* ── Background Video (bgv) ── */}
+      {/* ── Background Shader Gradient ── */}
       <div className="absolute inset-0 z-0 overflow-hidden">
         <div className="absolute inset-0 bg-void" style={{ zIndex: -1 }} />
 
-        <video
-          ref={videoRef}
-          src={bgv}
-          autoPlay={!reduceMotion}
-          loop
-          muted
-          playsInline
-          preload="auto"
-          aria-hidden="true"
-          className="absolute inset-0 w-full h-full object-cover"
-        />
+        <div aria-hidden="true" className="absolute inset-0">
+          <Suspense fallback={null}>
+            <HeroShaderGradient reduceMotion={reduceMotion} />
+          </Suspense>
+        </div>
 
-        {/* Dark overlay for text legibility over the video */}
-        <div className="absolute inset-0 bg-void/60" />
-        <div className="absolute inset-0 bg-gradient-to-b from-void/75 via-transparent to-void/95" />
+        {/* Dark overlay for text legibility over the gradient */}
+        <div className="absolute inset-0 bg-void/55" />
+        <div className="absolute inset-0 bg-gradient-to-b from-void/70 via-transparent to-void/90" />
 
         {/* Quick jump to next section */}
         <div className="absolute bottom-6 end-6 z-20 flex items-center gap-2">
@@ -99,6 +86,15 @@ export default function Hero({ onOpenDataRoom }) {
 
       {/* ── Hero Content ── */}
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center z-10 my-auto">
+
+        {/* Brand mark */}
+        <img
+          src={comcomLogo}
+          alt="COMCOM Group"
+          loading="eager"
+          fetchPriority="high"
+          className="mx-auto h-20 sm:h-24 md:h-28 w-auto object-contain mb-8 drop-shadow-[0_8px_32px_rgba(227,26,148,0.25)] animate-fade-up"
+        />
 
         {/* Overline */}
         <p className="eyebrow mb-5 animate-fade-up">
